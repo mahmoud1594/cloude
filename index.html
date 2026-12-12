@@ -382,10 +382,10 @@ body{background:#0b0b0d!important}
 .scrollcue{position:absolute;bottom:24px;left:50%;z-index:3;width:24px;height:38px;border:1.5px solid rgba(255,255,255,.35);border-radius:12px;transform:translateX(-50%)}
 .scrollcue:after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--gold);animation:cue 1.6s ease-in-out infinite}
 @keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
-@media(max-width:960px){.burj{opacity:.45;inset-inline-end:-30px;height:80svh}.feature-wrap{display:none}}
+@media(max-width:960px){.burj{opacity:.45;inset-inline-end:-30px;height:80svh}.feature-wrap{display:block;margin:28px auto 0;max-width:420px;justify-self:center}}
 @media(prefers-reduced-motion:reduce){.bdraw{stroke-dashoffset:0;animation:none}.bfill,.hero .w,.hero .fx{opacity:1;animation:none;transform:none}.rise,.dust,.marq div,.hero .bg,.sw.br,.feature-wrap{animation:none!important}.rise{display:none}.beacon{opacity:1;animation:none}}
 
-@media(max-width:960px){.hero .c{grid-template-columns:1fr}.feature-wrap{display:none}.grid{grid-template-columns:repeat(2,1fr);gap:16px}.how{grid-template-columns:1fr}.mbox{grid-template-columns:1fr}.mbox .mi{aspect-ratio:4/3;min-height:0}}
+@media(max-width:960px){.hero .c{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:16px}.how{grid-template-columns:1fr}.mbox{grid-template-columns:1fr}.mbox .mi{aspect-ratio:4/3;min-height:0}}
 @media(max-width:560px){.c{padding:0 18px}.grid{grid-template-columns:1fr}.hstats{gap:20px}.hstats b{font-size:22px}header img{height:34px}.lang button{padding:5px 7px;font-size:12px}.spec dl{grid-template-columns:1fr}.mbox .mt{padding:22px}.ctas{flex-direction:column}.ctas .btn{width:100%}section.blk{padding:80px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 .mbox .mi{aspect-ratio:auto!important;overflow:hidden;display:block!important}.mbox .mi img{position:static!important;width:100%!important;height:auto!important;max-height:62vh;aspect-ratio:1/1;object-fit:cover;margin:0 auto}
@@ -641,7 +641,7 @@ const D=[["G Brabus Gray","SUV","boxy",4.1,800,5,"bespoke icon"],["G Brabus Whit
 
 const cars=D.map((r,i)=>({n:r[0],c:r[1],t:r[3],hp:r[4],s:r[5],tags:r[6].split(" "),img:`img/c${i+1}.jpg`,i,sp:SP[i]}));
 const $=id=>document.getElementById(id);
-let lang="en",cat="All",cur=0,lastFocus=null,showAll=false,fi=0,dm=0;const FIRST=9,FEAT=[5,2,8,6,4];
+let lang="en",cat="All",cur=0,lastFocus=null,showAll=false,fi=0,dm=0;const FIRST=9,FEAT=[0,1,2,7];
 const t=k=>T[lang][k]??T.en[k];
 const wa=(car,drv)=>`https://wa.me/${WA}?text=${encodeURIComponent(t("msg").replace("{car}",car||"")+(drv?"\n"+t("drvline"):""))}`;
 const tag=g=>TAG[g][LANGS.indexOf(lang)];
@@ -674,7 +674,7 @@ function grid(){
    ${priceHTML(c)}
 </div></article>`).join("");
  document.querySelectorAll(".reveal:not(.in)").forEach(el=>io.observe(el))}
-function feat(k){fi=k;const F=$("feat");F.classList.remove("swap");void F.offsetWidth;F.classList.add("swap");const c=cars[FEAT[k]];$("fimg").src=c.img;$("fimg").alt=c.n;$("fname").textContent=c.n;$("fsub").textContent=`0–100 ${c.t} s · ${c.hp} ${t("hp")}`;$("feat").dataset.open=c.i;$("feat").setAttribute("aria-label",c.n);
+function feat(k){fi=k;const F=$("feat");F.classList.remove("swap");void F.offsetWidth;F.classList.add("swap");const c=cars[FEAT[k]];$("fimg").src=`img/studio/c${c.i+1}.jpg`;$("fimg").alt=c.n;$("fname").textContent=c.n;$("fsub").textContent=`0–100 ${c.t} s · ${c.hp} ${t("hp")}`;$("feat").dataset.open=c.i;$("feat").setAttribute("aria-label",c.n);
  $("dots").innerHTML=FEAT.map((_,j)=>`<button data-f="${j}" class="${j==k?"on":""}" aria-label="${cars[FEAT[j]].n}"></button>`).join("")}
 function open(k){if(!$("modal").classList.contains("open"))lastFocus=document.activeElement;cur=k;const c=cars[k],p=c.sp;$("modal").classList.add("open");document.body.style.overflow="hidden";
  $("mImg").src=c.img;buildGal(k);$("mImg").alt=c.n;$("mName").textContent=c.n;$("mCat").textContent=t(c.c);$("mBook").href=wa(c.n,dm);
