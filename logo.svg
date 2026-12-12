@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" role="img" aria-label="Royalty GT">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD54D"/><stop offset=".55" stop-color="#FFBE00"/><stop offset="1" stop-color="#CC9600"/></linearGradient></defs>
+<g fill="url(#g)"><path d="M16 94 L8 40 L38 66 L60 26 L82 66 L112 40 L104 94 Z"/><rect x="14" y="101" width="92" height="11" rx="2"/><circle cx="8" cy="36" r="7"/><circle cx="60" cy="21" r="7"/><circle cx="112" cy="36" r="7"/></g>
+<path d="M60 70 l7 9 -7 9 -7-9z" fill="#0a0a0a"/>
+<text x="138" y="84" font-family="Poppins,Inter,Arial,sans-serif" font-size="54" font-weight="600" letter-spacing="5" fill="#F4F1EA">ROYALTY <tspan fill="url(#g)">GT</tspan></text>
+<text x="141" y="116" font-family="Poppins,Inter,Arial,sans-serif" font-size="17" font-weight="500" letter-spacing="9.5" fill="#C9C9CC">CAR RENTAL · DUBAI</text>
+</svg>

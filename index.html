@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Royalty GT Car Rental · Dubai · Zero Deposit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Rubik+Dirt&family=Noto+Kufi+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--s1:#0e0e0d;--line:rgba(212,175,90,.16);--ink:#ffffff;--ink2:#d6d2ca;--ink3:#9c968b;--gold:#d4af5a;--gold-h:#e6c577;--r:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg) radial-gradient(1200px 600px at 80% 40%,rgba(201,162,78,.06),transparent 70%);background-attachment:fixed;color:var(--ink);font:400 16px/1.6 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+[dir=rtl] body{font-family:"Noto Kufi Arabic",Poppins,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.c{max-width:1240px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+.gold{color:var(--gold)}
+.eyebrow{font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+[dir=rtl] .eyebrow{letter-spacing:0}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:48px;padding:0 22px;border-radius:var(--r);font-weight:600;font-size:15px;transition:background-color .16s ease-out,border-color .16s ease-out,transform .16s ease-out;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-p{background:var(--gold);color:#16110a}.btn-p:hover{background:var(--gold-h)}
+.btn-s{border:1px solid rgba(255,255,255,.22);color:var(--ink)}.btn-s:hover{border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.04)}
+.btn-sm{height:40px;padding:0 16px;font-size:14px;border-radius:8px}
+.btn svg{width:18px;height:18px;flex:none}
+a:focus-visible,button:focus-visible,.card:focus-visible{outline:2px solid var(--gold-h);outline-offset:3px}
+/* header */
+header{position:absolute;inset:0 0 auto;z-index:20}
+header .c{display:flex;justify-content:space-between;align-items:center;height:84px}
+header img{height:44px;filter:drop-shadow(0 2px 8px rgba(0,0,0,.85))}
+.hr{display:flex;align-items:center;gap:16px}
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:8px;padding:3px;background:rgba(11,10,9,.55);backdrop-filter:blur(6px)}
+.lang button{padding:5px 10px;border-radius:6px;font-size:13px;font-weight:500;color:var(--ink2);transition:color .16s,background .16s}
+.lang button:hover{color:var(--ink)}.lang button.on{background:rgba(255,255,255,.1);color:var(--ink)}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:120px 0 64px}
+.hero .bg{position:absolute;inset:0;background:url(img/hero.jpg) center 30%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,9,.92) 0%,rgba(11,10,9,.7) 42%,rgba(11,10,9,.55) 75%),linear-gradient(180deg,transparent 60%,var(--bg) 100%)}
+[dir=rtl] .hero:after{background:linear-gradient(270deg,rgba(11,10,9,.92) 0%,rgba(11,10,9,.7) 42%,rgba(11,10,9,.55) 75%),linear-gradient(180deg,transparent 60%,var(--bg) 100%)}
+.sw{position:absolute;pointer-events:none;z-index:1;opacity:.9}
+.sw.br{bottom:-40px;inset-inline-end:-60px;width:min(520px,60vw)}
+[dir=rtl] .sw.br{transform:scaleX(-1)}
+.hero .c{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,76px);margin-top:16px}
+.hero p.sub{margin-top:20px;max-width:520px;font-size:18px;color:var(--ink2)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hstats{display:grid;grid-template-columns:repeat(3,auto);gap:32px;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);width:fit-content}
+.hstats b{display:block;font-size:28px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.hstats span{font-size:13px;color:var(--ink3)}
+.feature{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1;background:var(--s1);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.feature img{width:100%;height:100%;object-fit:cover;transition:opacity .5s}
+.feature .fcap{position:absolute;inset:auto 0 0 0;padding:20px;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.feature .fcap b{font-size:18px;font-weight:600;display:block}.feature .fcap span{font-size:13px;color:var(--ink2)}
+.dots{display:flex;gap:6px;margin-top:14px;justify-content:center}.dots button{width:24px;height:3px;border-radius:2px;background:rgba(255,255,255,.2)}.dots button.on{background:var(--gold)}
+/* sections */
+section.blk{padding:112px 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.sh h2{font-size:clamp(32px,4vw,48px);margin-top:10px}.sh p{color:var(--ink2);margin-top:12px;max-width:560px}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.filters button{height:36px;padding:0 14px;border-radius:8px;border:1px solid var(--line);font-size:14px;font-weight:500;color:var(--ink2);background:rgba(11,10,9,.6);transition:.16s}
+.filters button:hover{color:var(--ink);border-color:rgba(255,255,255,.25)}
+.filters button.on{background:var(--ink);color:#111;border-color:var(--ink)}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;color:#18171a;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .2s ease-out,box-shadow .2s ease-out;box-shadow:0 1px 2px rgba(0,0,0,.2),0 10px 30px rgba(0,0,0,.35)}
+.card:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(0,0,0,.2),0 18px 44px rgba(0,0,0,.5)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:#e9e6e0}
+.card .ph img{width:100%;height:100%;object-fit:cover;object-position:center 58%;transition:transform .5s ease-out}
+.card:hover .ph img{transform:scale(1.04)}
+.card .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card .cat{font-size:12px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:#8a6a2c}
+[dir=rtl] .card .cat{letter-spacing:0}
+.card h3{font-size:19px;margin-top:4px;color:#141316}
+.cs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ebe8e2;border-bottom:1px solid #ebe8e2}
+.cs div{padding:10px 0;font-size:12px;color:#6c6860}.cs div+div{padding-inline-start:12px;border-inline-start:1px solid #ebe8e2}
+.cs b{display:block;font-size:17px;font-weight:600;color:#141316;font-variant-numeric:tabular-nums;line-height:1.3}
+.cs b small{font-size:12px;font-weight:500;color:#8d887e}
+.ca{display:flex;gap:8px;margin-top:auto}
+.ca .btn-sm{flex:1}
+.btn-d{border:1px solid #dcd8d0;color:#141316}.btn-d:hover{border-color:#141316}
+.more{display:flex;justify-content:center;margin-top:40px}
+.note{color:var(--ink3);font-size:13px;margin-top:24px}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .5s ease-out,transform .5s ease-out}.reveal.in{opacity:1;transform:none}
+/* how */
+.how{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.steps{display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.step .n{font-size:15px;font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums}
+.step b{display:block;font-weight:600}.step span{color:var(--ink2);font-size:15px}
+.panel{border:1px solid var(--line);border-radius:14px;background:rgba(20,18,16,.85);padding:32px}
+.panel h3{font-size:20px}
+.inc{display:flex;flex-direction:column;margin-top:16px}
+.inc div{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--line);color:var(--ink)}
+.inc svg{width:20px;height:20px;color:var(--gold);flex:none;margin-top:2px}
+.pays{display:flex;gap:10px;margin-top:20px}
+.tabby,.tamara{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:8px;font-weight:700;font-size:18px;letter-spacing:-.02em;color:#111}
+.tabby{background:#3effc0}.tamara{background:linear-gradient(90deg,#f7c3e1,#fcd9b8,#c7f3e3);font-size:16px}
+/* cta band */
+.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(11,10,9,.8)}
+.band .c{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-top:56px;padding-bottom:56px}
+.band h2{font-size:clamp(28px,4vw,44px)}
+footer{padding:32px 0 110px;color:var(--ink3);font-size:13px}
+footer .c{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wa{position:fixed;inset-inline-end:20px;bottom:20px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .16s}
+.wa:hover{transform:scale(1.06)}.wa svg{width:28px;height:28px}
+/* modal */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.mbox{position:relative;width:min(1080px,100%);max-height:92vh;overflow:auto;background:#fff;color:#18171a;border-radius:16px;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.mbox .mi{background:#e9e6e0;position:relative;min-height:100%}.mbox .mi img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.mbox .mt{padding:32px;display:flex;flex-direction:column;gap:20px}
+.mbox h3{font-size:clamp(24px,2.6vw,32px)}
+.mk{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mk div{background:#f6f4f0;border-radius:10px;padding:14px;font-size:12px;color:#6c6860}
+.mk b{display:block;font-size:26px;font-weight:600;color:#141316;font-variant-numeric:tabular-nums;line-height:1.15}
+.mk b small{font-size:12px;font-weight:500;color:#8d887e}
+.spec h4,.mtags h4,.spec [data-h4],.mtags [data-h4]{font-size:13px;font-weight:600;color:#6c6860;margin-bottom:8px}
+.spec dl{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.spec dl div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #ebe8e2;font-size:14px}
+.spec dt{color:#6c6860}.spec dd{font-weight:500;text-align:end;font-variant-numeric:tabular-nums}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;background:#f3ead6;color:#6e5220}
+.mx{position:absolute;top:14px;inset-inline-end:14px;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;z-index:2;display:grid;place-items:center}
+.mx svg{width:18px;height:18px}
+.mnav{display:flex;gap:8px}.mnav .btn{flex:1}
+
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.opt{border:1px solid var(--line);border-radius:14px;background:rgba(20,18,16,.85);padding:32px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.opt.featured{border-color:rgba(201,162,78,.55);background:linear-gradient(180deg,rgba(201,162,78,.08),rgba(20,18,16,.9))}
+.opt svg{width:32px;height:32px;color:var(--gold)}.opt h3{font-size:22px}.opt p{color:var(--ink2)}
+.opt ul{list-style:none;display:flex;flex-direction:column;gap:6px;color:var(--ink);font-size:15px}.opt li:before{content:"✓";color:var(--gold);margin-inline-end:8px}
+.opt .btn{margin-top:auto}
+.dtog{display:flex;gap:4px;background:#f2efe9;border-radius:10px;padding:4px}
+.dtog button{flex:1;height:38px;border-radius:7px;font-size:14px;font-weight:500;color:#6c6860}
+.dtog button.on{background:#fff;color:#141316;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+@media(max-width:960px){.opts{grid-template-columns:1fr}}
+
+/* ===== dark surfaces (no white) ===== */
+.card{background:linear-gradient(180deg,#1a1814,#121110);color:var(--ink);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.card:hover{border-color:rgba(201,162,78,.45);box-shadow:0 18px 44px rgba(0,0,0,.6),0 0 0 1px rgba(201,162,78,.25)}
+.card .ph{background:#0f0e0c}.card h3{color:var(--ink)}.card .cat{color:var(--gold)}
+.cs{border-color:var(--line)}.cs div{color:var(--ink3)}.cs div+div{border-color:var(--line)}.cs b{color:var(--ink)}.cs b small{color:var(--ink3)}
+.btn-d{border:1px solid rgba(255,255,255,.18);color:var(--ink)}.btn-d:hover{border-color:var(--gold);color:var(--gold-h)}
+.filters button.on{background:var(--gold);color:#16110a;border-color:var(--gold)}
+.filters button{display:inline-flex;align-items:center;gap:8px}.filters svg{width:18px;height:18px;flex:none}
+.mbox{background:#141210;color:var(--ink);border:1px solid rgba(201,162,78,.3)}
+.mbox .mi{background:#0f0e0c}.mk div{background:#1d1a16;color:var(--ink3)}.mk b{color:var(--ink)}.mk b small{color:var(--ink3)}
+.spec h4,.mtags h4,.spec [data-h4],.mtags [data-h4]{color:var(--ink3)}.spec dl div{border-color:var(--line)}.spec dt{color:var(--ink3)}
+.tag{background:rgba(201,162,78,.14);color:var(--gold-h)}
+.dtog{background:#1d1a16}.dtog button{color:var(--ink3)}.dtog button.on{background:var(--gold);color:#16110a;box-shadow:none}
+#mCat{color:var(--gold)!important}
+/* ===== street racing streaks ===== */
+.streaks{position:absolute;inset:auto 0 0 0;height:42%;z-index:1;pointer-events:none;overflow:hidden;mask:linear-gradient(180deg,transparent,#000 35%)}
+.streaks i{position:absolute;left:-40%;height:2px;border-radius:2px;filter:blur(.6px);opacity:0;animation:streak linear infinite}
+.streaks i.r{background:linear-gradient(90deg,transparent,rgba(255,60,40,.0) 10%,rgba(255,70,50,.9) 80%,#fff 100%);box-shadow:0 0 12px rgba(255,60,40,.7)}
+.streaks i.g{background:linear-gradient(90deg,transparent,rgba(243,220,156,.0) 10%,rgba(243,220,156,.9) 80%,#fff 100%);box-shadow:0 0 12px rgba(243,220,156,.6)}
+@keyframes streak{0%{transform:translateX(0);opacity:0}8%{opacity:1}100%{transform:translateX(260vw);opacity:0}}
+[dir=rtl] .streaks{transform:scaleX(-1)}
+.card .ph{position:relative}
+.card .ph:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 40px,rgba(243,220,156,.0) 40px 42px);background:linear-gradient(100deg,transparent 30%,rgba(243,220,156,.35) 48%,rgba(255,255,255,.5) 50%,transparent 60%);transform:translateX(-130%);transition:transform .7s ease-out}
+.card:hover .ph:after{transform:translateX(130%)}
+.marq div{animation-duration:38s}
+@media(prefers-reduced-motion:reduce){.streaks{display:none}}
+
+/* ===== audit fixes + price gate ===== */
+.lang button{min-height:36px;min-width:40px}
+.filters button{height:44px;padding:0 16px}
+.dots button{position:relative;width:28px;height:3px}.dots button:before{content:"";position:absolute;inset:-14px -4px}
+.mnav .btn,.btn-sm{min-height:44px}
+.price{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:8px;background:rgba(201,162,78,.08);border:1px dashed rgba(201,162,78,.35);font-size:14px}
+.price b{font-size:18px;font-weight:600;color:var(--gold-h);font-variant-numeric:tabular-nums}.price small{color:var(--ink3);font-size:12px}
+.price.locked{cursor:pointer}.price.locked span{color:var(--ink2);display:inline-flex;align-items:center;gap:8px}.price svg{width:16px;height:16px;color:var(--gold)}
+.price .ul{color:var(--gold-h);font-weight:600;font-size:13px}
+.gate{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;padding:20px}
+.gate.open{display:flex}
+.gbox{width:min(440px,100%);background:#141210;border:1px solid rgba(201,162,78,.35);border-radius:16px;padding:28px;position:relative}
+.gbox h3{font-size:22px}.gbox p{color:var(--ink2);font-size:15px;margin-top:6px}
+.fld{display:flex;flex-direction:column;gap:6px;margin-top:16px}
+.fld label{font-size:13px;font-weight:500;color:var(--ink2)}
+.fld input{height:46px;border-radius:8px;border:1px solid rgba(255,255,255,.16);background:#0f0e0c;color:var(--ink);padding:0 14px;font:inherit;font-size:15px}
+.fld input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:transparent}
+.fld .err{color:#ff8a7a;font-size:13px;min-height:0}
+.gbox .btn{width:100%;margin-top:20px}.gbox .fine{font-size:12px;color:var(--ink3);margin-top:12px}
+
+/* ===== drag rail + tilt ===== */
+.rail-wrap{padding:96px 0 16px}
+.rh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:28px}
+.rh h2{font-size:clamp(28px,3.6vw,44px);margin-top:10px}
+.hint{display:inline-flex;align-items:center;gap:8px;color:var(--ink3);font-size:14px}.hint svg{width:20px;height:20px;color:var(--gold);animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+.rail{display:flex;gap:20px;overflow-x:auto;padding:8px max(24px,calc((100vw - 1240px)/2 + 24px)) 32px;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.rail::-webkit-scrollbar{display:none}.rail.drag{cursor:grabbing;scroll-snap-type:none}.rail.drag *{pointer-events:none}
+.rcard{flex:0 0 min(78vw,380px);scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);background:var(--s1);transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .2s}
+.rcard img{width:100%;height:100%;object-fit:cover;object-position:center 58%;pointer-events:none;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.rcard:hover{border-color:rgba(212,175,90,.6)}.rcard:hover img{transform:scale(1.06)}
+.rcard .rc{position:absolute;inset:auto 0 0 0;padding:22px;background:linear-gradient(transparent,rgba(0,0,0,.92));text-align:start}
+.rcard .rc b{display:block;font-size:20px;font-weight:600;color:#fff}.rcard .rc span{font-size:13px;color:var(--gold-h)}
+.rcard .num{position:absolute;top:16px;inset-inline-start:18px;font-size:13px;font-weight:600;color:var(--gold);letter-spacing:.08em}
+.card{transform-style:preserve-3d;will-change:transform;display:flex;flex-direction:column}
+.card.tilt{transition:transform .08s linear,box-shadow .2s}
+.ca .btn-sm svg{width:16px;height:16px;transition:transform .2s}.card:hover .ca svg{transform:translateX(4px)}
+[dir=rtl] .ca .btn-sm svg{transform:scaleX(-1)}
+.sh h2,.rh h2,.how h2{background:linear-gradient(90deg,#fff 0%,#fff 60%,var(--gold-h) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ===== PDF identity ===== */
+.dirt{font-family:"Rubik Dirt",Poppins,sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.01em}
+[dir=rtl] .dirt{font-family:"Noto Kufi Arabic",sans-serif!important;font-weight:700!important;text-transform:none}
+.hero h1.dirt{font-size:clamp(44px,7vw,96px);line-height:.98;filter:drop-shadow(0 0 16px rgba(243,220,156,.28)) drop-shadow(0 3px 2px rgba(0,0,0,.6))}
+.hero h1.dirt .w{background:linear-gradient(100deg,#9a7330 0%,#f6e3a8 30%,#c99b45 50%,#fff1c4 65%,#b08534 85%,#ecd08d 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.sw.tl{position:absolute;top:-30px;inset-inline-start:-50px;width:min(460px,60vw);z-index:1;pointer-events:none;animation:swin2 1.4s cubic-bezier(.2,.7,.2,1) .2s both}
+@keyframes swin2{from{transform:translate(-120px,-80px);opacity:0}}
+[dir=rtl] .sw.tl{transform:scaleX(-1);animation:none}
+.zero{padding:72px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;overflow:hidden;background:#050505}
+.zero .c{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.zero h2{font-size:clamp(48px,9vw,120px);line-height:.9;color:#fff;text-shadow:0 0 18px rgba(255,255,255,.2),0 4px 0 #000;letter-spacing:.01em}
+.zero .pays2{display:flex;flex-direction:column;gap:12px}
+.zero .tabby,.zero .tamara{height:60px;min-width:180px;justify-content:center;font-size:30px;border-radius:12px}.zero .tamara{font-size:26px}
+.zero:before{content:"";position:absolute;width:520px;height:260px;inset-inline-end:-120px;bottom:-110px;background:linear-gradient(135deg,transparent 42%,#c99b45 46%,#fff1c4 50%,#c99b45 54%,transparent 58%);opacity:.7}
+/* loyalty */
+.loy{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center}
+.loy h2{font-size:clamp(32px,4vw,48px);margin-top:10px}
+.loy p{color:var(--ink2);margin-top:12px}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.perk{border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,rgba(212,175,90,.07),rgba(14,14,13,.9));padding:22px;transition:transform .25s,border-color .25s}
+.perk:hover{transform:translateY(-4px);border-color:rgba(212,175,90,.5)}
+.perk svg{width:28px;height:28px;color:var(--gold)}.perk b{display:block;margin-top:12px;font-size:17px}.perk span{color:var(--ink2);font-size:14px}
+.card-vip{margin-top:28px;aspect-ratio:1.6;max-width:360px;border-radius:16px;padding:22px;background:linear-gradient(135deg,#1a1610,#050505 55%,#2a2114);border:1px solid rgba(212,175,90,.45);position:relative;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.5);animation:float 6s ease-in-out infinite}
+.card-vip:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,241,196,.25) 50%,transparent 65%);transform:translateX(-100%);animation:sheen 4.5s ease-in-out infinite}
+@keyframes sheen{60%,100%{transform:translateX(100%)}}@keyframes float{50%{transform:translateY(-8px) rotate(-1deg)}}
+.card-vip img{height:34px}.card-vip .tier{position:absolute;bottom:20px;inset-inline-start:22px;font-weight:600;letter-spacing:.2em;color:var(--gold-h);font-size:13px}
+.card-vip .chip{position:absolute;top:24px;inset-inline-end:22px;width:42px;height:32px;border-radius:6px;background:linear-gradient(135deg,#f6e3a8,#b08534)}
+@media(max-width:960px){.loy{grid-template-columns:1fr}.perks{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.perks{grid-template-columns:1fr}.zero .tabby,.zero .tamara{height:48px;min-width:140px;font-size:22px}}
+@media(prefers-reduced-motion:reduce){.card-vip,.card-vip:after,.sw.tl{animation:none}}
+
+/* ===== show full car ===== */
+.card .ph{aspect-ratio:1/1;background:radial-gradient(ellipse at 50% 70%,#1c1a16,#0a0a09 70%)}
+.card .ph img{object-fit:cover;object-position:center}
+.rcard{aspect-ratio:auto;display:flex;flex-direction:column}
+.rcard img{aspect-ratio:1/1;height:auto;object-position:center}
+.rcard .rc{position:static;background:none;padding:16px 20px 20px}
+.mbox .mi{background:#0a0a09;display:flex;align-items:center}
+.mbox .mi img{position:static;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}
+.feature{aspect-ratio:1/1}.feature img{object-position:center}
+
+/* ===== PDF card style (dark brown + gold) ===== */
+.card{background:linear-gradient(180deg,#1d160d 0%,#0d0a06 100%)!important;color:#fff;border:1px solid rgba(212,175,90,.45)!important;border-radius:16px;padding:16px;box-shadow:0 14px 34px rgba(0,0,0,.6)!important}
+.card:hover{border-color:#d4af5a!important;box-shadow:0 18px 44px rgba(0,0,0,.7),0 0 24px rgba(212,175,90,.15)!important}
+.card .bd{padding:4px 4px 0;text-align:center;gap:12px;order:-1}
+.card h3{color:#fff!important;font-weight:800;font-size:20px}
+.card .cat{color:#d4af5a!important}
+.card .ph{border-radius:22px;margin-top:12px;order:2;border:1px solid rgba(212,175,90,.25)}
+.cs{border-color:rgba(212,175,90,.2)!important}.cs div{color:#b9a888!important}.cs div+div{border-color:rgba(212,175,90,.2)!important}.cs b{color:#f3dc9c!important}.cs b small{color:#b9a888!important}
+.card .price{background:linear-gradient(90deg,#c99b45,#f1d891,#c99b45);border:0}.card .price span,.card .price small{color:#2b1d0c}.card .price b{color:#1a1107}.card .price .ul{color:#1a1107}.card .price svg{color:#2b1d0c}
+.card .btn-d{border:1.5px solid rgba(212,175,90,.6);color:#f3dc9c;background:transparent}.card .btn-d:hover{background:#d4af5a;color:#1a1107;border-color:#d4af5a}
+.card .ca{order:3;margin-top:12px}
+
+/* ===== night mode polish ===== */
+.card .ph{background:#000}
+
+.hero .bg{filter:saturate(1.15) contrast(1.05)}
+.eyebrow{text-shadow:0 0 12px rgba(212,175,90,.45)}
+.btn-p{box-shadow:0 0 0 rgba(212,175,90,0);transition:box-shadow .3s,background-color .16s}.btn-p:hover{box-shadow:0 0 24px rgba(212,175,90,.45)}
+.filters button.on{box-shadow:0 0 18px rgba(212,175,90,.4)}
+
+/* ===== services, instagram, footer ===== */
+.svgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{border:1px solid var(--line);border-radius:14px;padding:24px;background:linear-gradient(180deg,#1d160d,#0d0a06);display:flex;flex-direction:column;gap:8px;transition:transform .25s,border-color .25s}
+.sv:hover{transform:translateY(-4px);border-color:rgba(212,175,90,.6)}
+.sv svg{width:30px;height:30px;color:var(--gold)}.sv b{font-size:17px;margin-top:6px}.sv span{color:var(--ink2);font-size:14px}
+.ig{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.ig h2{font-size:clamp(30px,4vw,46px);margin-top:10px}.ig p{color:var(--ink2);margin-top:12px;max-width:480px}
+.ig .btn svg{width:18px;height:18px}
+.reel{position:relative;display:block;aspect-ratio:9/14;max-width:340px;justify-self:center;border-radius:20px;overflow:hidden;border:1px solid rgba(212,175,90,.45);box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 40px rgba(214,41,118,.15)}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.reel:hover img{transform:scale(1.06)}
+.reel:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.75));z-index:1}
+.play{position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);display:grid;place-items:center;z-index:2;color:#fff;animation:pulse 2s ease-in-out infinite}
+.play svg{width:30px;height:30px;margin-left:4px}@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(255,255,255,0)}0%{box-shadow:0 0 0 0 rgba(255,255,255,.35)}}
+.rcap{position:absolute;inset:auto 0 0 0;padding:18px;z-index:2;display:flex;flex-direction:column;gap:4px;font-size:13px;color:#eee;text-align:start}.rcap b{font-size:14px}
+.igbadge{position:absolute;top:14px;inset-inline-end:14px;z-index:2;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:#fff;background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)}.igbadge svg{width:20px;height:20px}
+footer{padding:64px 0 110px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.fgrid>div{display:flex;flex-direction:column;gap:10px}.fgrid h4,.fgrid [data-h4]{color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.fgrid a:hover{color:var(--gold-h)}.fdesc{max-width:340px;margin-top:8px}
+.soc{display:flex;gap:10px;margin-top:8px}.soc a{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;color:var(--ink);transition:.2s}.soc a:hover{border-color:var(--gold);color:var(--gold)}.soc svg{width:20px;height:20px}
+.fbot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--ink3);font-size:13px}
+@media(max-width:960px){.svgrid{grid-template-columns:1fr 1fr}.ig{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}}
+@media(max-width:560px){.svgrid{grid-template-columns:1fr}}
+
+/* ===== redesign: nav, trust, faq, contact ===== */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(5,5,5,.86);backdrop-filter:blur(12px);border-color:var(--line)}
+header .c{height:76px}
+.nav{display:flex;gap:28px;font-size:14px;font-weight:500}.nav a{color:var(--ink2);position:relative;padding:6px 0}.nav a:hover{color:#fff}
+.nav a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--gold);transform:scaleX(0);transition:transform .25s}.nav a:hover:after{transform:scaleX(1)}
+.callbtn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-radius:8px;border:1px solid rgba(212,175,90,.5);color:var(--gold-h);font-size:13px;font-weight:600}.callbtn svg{width:16px;height:16px}.callbtn:hover{background:rgba(212,175,90,.1)}
+.trust{border-top:1px solid var(--line);background:#080706}
+.trust .c{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px;font-size:14px;color:var(--ink2)}
+.trust b{color:#fff;font-size:18px}.stars{color:var(--gold);font-style:normal;letter-spacing:2px}.trust em{font-style:normal}
+.tt{display:flex;gap:8px}.tt i{font-style:normal;font-weight:700;font-size:14px;padding:4px 10px;border-radius:6px;color:#111}.tt .tabby{background:#3effc0;height:auto}.tt .tamara{background:linear-gradient(90deg,#f7c3e1,#fcd9b8,#c7f3e3);height:auto}
+.faqw{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.faqw h2{font-size:clamp(30px,4vw,46px);margin-top:10px}.faqw p{color:var(--ink2);margin-top:12px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--gold);font-size:24px;font-weight:400;transition:transform .25s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{margin:0 0 18px;color:var(--ink2);animation:fadein .35s ease-out}@keyframes fadein{from{opacity:0;transform:translateY(-4px)}}
+.ctg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ctc{border:1px solid var(--line);border-radius:14px;padding:24px;background:linear-gradient(180deg,#1d160d,#0d0a06);display:flex;flex-direction:column;gap:6px;transition:transform .25s,border-color .25s;min-width:0}
+.ctc:hover{transform:translateY(-4px);border-color:rgba(212,175,90,.6)}
+.ctc svg{width:28px;height:28px;color:var(--gold);margin-bottom:8px}.ctc span{color:var(--ink3);font-size:13px}.ctc b{font-size:15px;word-break:break-word}
+@media(max-width:1100px){.nav{display:none}}
+@media(max-width:960px){.faqw{grid-template-columns:1fr}.ctg{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.lang button{min-width:0;min-height:32px;padding:4px 6px;font-size:11.5px}.hr{gap:6px}header img{height:30px!important}.callbtn span{display:none}.callbtn{width:38px;padding:0;justify-content:center}.ctg{grid-template-columns:1fr}.trust .c{justify-content:center;font-size:13px}}
+
+.card .ph,.rcard,.feature,.mbox .mi,.reel{box-shadow:none!important}.card .ph{border:0!important;background:#17171a!important}
+/* ===== BRAND PALETTE (from royaltygt.com + Instagram): charcoal black, amber #FFBE00, white ===== */
+:root{--bg:#0b0b0d;--s1:#17171a;--line:rgba(255,255,255,.1);--ink:#fff;--ink2:#c9c9cc;--ink3:#a2a2a3;--gold:#ffbe00;--gold-h:#ffcc33;--gold2:#ffcc33}
+body{background:#0b0b0d!important}
+.card{background:#17171a!important;border:1px solid rgba(255,255,255,.08)!important;box-shadow:0 10px 30px rgba(0,0,0,.5)!important}
+.card:hover{border-color:#ffbe00!important;box-shadow:0 16px 40px rgba(0,0,0,.6)!important}
+.card .cat{color:#ffbe00!important}.cs b{color:#fff!important}.cs div{color:#a2a2a3!important}.cs,.cs div+div{border-color:rgba(255,255,255,.08)!important}.cs b small{color:#a2a2a3!important}
+.card .price{background:#ffbe00!important}.card .price span,.card .price small,.card .price b,.card .price .ul,.card .price svg{color:#111!important}
+.card .btn-d{border-color:rgba(255,255,255,.22)!important;color:#fff!important}.card .btn-d:hover{background:#ffbe00!important;color:#111!important;border-color:#ffbe00!important}
+.card .ph{border-color:rgba(255,255,255,.06)!important}
+.btn-p{background:#ffbe00;color:#111}.btn-p:hover{background:#ffcc33;box-shadow:0 0 24px rgba(255,190,0,.4)}
+.filters button.on{background:#ffbe00!important;color:#111!important;border-color:#ffbe00!important;box-shadow:none}
+.sv,.ctc,.opt,.perk,.panel{background:#17171a!important;border-color:rgba(255,255,255,.08)!important}
+.sv:hover,.ctc:hover,.perk:hover{border-color:#ffbe00!important}
+.opt.featured{border-color:#ffbe00!important;background:#17171a!important}
+.mbox{background:#121214!important;border-color:rgba(255,255,255,.12)!important}.mk div{background:#1e1e22!important}.tag{background:rgba(255,190,0,.12)!important;color:#ffcc33!important}
+.dtog{background:#1e1e22!important}.dtog button.on{background:#ffbe00!important;color:#111!important}
+.price{background:rgba(255,190,0,.08);border-color:rgba(255,190,0,.4)}
+.sh h2,.rh h2,.how h2{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#fff!important}
+.hero h1.dirt .w{background:none!important;color:#fff;-webkit-background-clip:border-box;background-clip:border-box}
+.hero h1.dirt .gold .w,.hero h1 .gold{color:#ffbe00!important}
+.hero h1.dirt{font-family:Poppins,sans-serif!important;font-weight:800!important;font-style:italic;letter-spacing:-.01em;filter:drop-shadow(0 4px 18px rgba(0,0,0,.6))}
+.eyebrow{color:#ffbe00;text-shadow:none}
+.zero h2{font-family:Poppins,sans-serif!important;font-weight:800!important;font-style:italic}
+.zero:before{background:linear-gradient(135deg,transparent 44%,#ffbe00 48%,#ffbe00 52%,transparent 56%)!important;opacity:.85}
+.card-vip{background:#17171a!important;border-color:#ffbe00!important}.card-vip .tier{color:#ffbe00}.card-vip .chip{background:#ffbe00}
+.trust{background:#121214}.stars{color:#ffbe00}
+.callbtn{border-color:rgba(255,190,0,.6);color:#ffbe00}
+.lang button.on{background:#ffbe00!important;color:#111!important}
+.marq span b{color:#ffbe00}
+.reel{border-color:rgba(255,255,255,.15)!important}
+/* ===== motion + Burj ===== */
+.hero .bg{animation:kb 28s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1.5%,-2%)}}
+.burj{position:absolute;z-index:1;inset-inline-end:clamp(-40px,2vw,40px);bottom:0;height:min(96svh,900px);width:auto;aspect-ratio:200/830;pointer-events:none;filter:drop-shadow(0 0 18px rgba(201,162,78,.35))}
+.burj svg{height:100%;width:100%;overflow:visible}
+.bdraw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.2s cubic-bezier(.6,0,.2,1) .3s forwards}
+.b2{animation-delay:1.6s;animation-duration:2.4s}.b3{animation-delay:2s;animation-duration:2.4s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.bfill{opacity:0;animation:fade 1.6s ease-out 2.6s forwards}
+@keyframes fade{to{opacity:1}}
+.rise{animation:rise 4.5s cubic-bezier(.4,0,.2,1) 3.4s infinite;opacity:0}
+.r2{animation-delay:5.6s}
+@keyframes rise{0%{transform:translateY(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateY(-800px);opacity:0}}
+.beacon{animation:blink 1.6s ease-in-out 3s infinite;opacity:0;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,100%{opacity:.15}50%{opacity:1}}
+.halo{animation-name:halo}@keyframes halo{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:.35;transform:scale(1.3)}}
+.dust{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.dust i{position:absolute;bottom:-10px;width:3px;height:3px;border-radius:50%;background:#f3dc9c;opacity:0;animation:dust linear infinite}
+@keyframes dust{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-105svh);opacity:0}}
+.hero .w{display:inline-block;opacity:0;transform:translateY(.5em);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.hero .fx{opacity:0;transform:translateY(14px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.sw.br{animation:swin 1.4s cubic-bezier(.2,.7,.2,1) .4s both}@keyframes swin{from{transform:translate(120px,80px);opacity:0}}
+[dir=rtl] .sw.br{animation-name:swinr}@keyframes swinr{from{transform:scaleX(-1) translate(120px,80px);opacity:0}to{transform:scaleX(-1)}}
+.feature-wrap{position:relative;z-index:3;animation:slide 1.1s cubic-bezier(.2,.7,.2,1) 1.2s both;max-width:420px;justify-self:start;margin-top:120px}
+[dir=rtl] .feature-wrap{justify-self:end}
+@keyframes slide{from{opacity:0;transform:translateX(60px)}}
+.feature img{animation:none}.feature.swap img{animation:fimg .7s ease-out}@keyframes fimg{from{opacity:0;transform:scale(1.06)}}
+.btn-p{position:relative;overflow:hidden}
+.btn-p:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s ease-out}
+.btn-p:hover:after{transform:translateX(120%)}
+.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;background:rgba(11,10,9,.7)}
+.marq div{display:inline-block;padding:16px 0;animation:marq 60s linear infinite;font-weight:500;color:var(--ink2)}
+.marq span{margin:0 28px}.marq b{color:var(--gold);font-weight:600}
+@keyframes marq{to{transform:translateX(-50%)}}
+[dir=rtl] .marq div{animation-name:marqr}@keyframes marqr{to{transform:translateX(50%)}}
+.card.reveal{transition-delay:calc(var(--i,0)*70ms)}
+.scrollcue{position:absolute;bottom:24px;left:50%;z-index:3;width:24px;height:38px;border:1.5px solid rgba(255,255,255,.35);border-radius:12px;transform:translateX(-50%)}
+.scrollcue:after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--gold);animation:cue 1.6s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+@media(max-width:960px){.burj{opacity:.45;inset-inline-end:-30px;height:80svh}.feature-wrap{display:none}}
+@media(prefers-reduced-motion:reduce){.bdraw{stroke-dashoffset:0;animation:none}.bfill,.hero .w,.hero .fx{opacity:1;animation:none;transform:none}.rise,.dust,.marq div,.hero .bg,.sw.br,.feature-wrap{animation:none!important}.rise{display:none}.beacon{opacity:1;animation:none}}
+
+@media(max-width:960px){.hero .c{grid-template-columns:1fr}.feature-wrap{display:none}.grid{grid-template-columns:repeat(2,1fr);gap:16px}.how{grid-template-columns:1fr}.mbox{grid-template-columns:1fr}.mbox .mi{aspect-ratio:4/3;min-height:0}}
+@media(max-width:560px){.c{padding:0 18px}.grid{grid-template-columns:1fr}.hstats{gap:20px}.hstats b{font-size:22px}header img{height:34px}.lang button{padding:5px 7px;font-size:12px}.spec dl{grid-template-columns:1fr}.mbox .mt{padding:22px}.ctas{flex-direction:column}.ctas .btn{width:100%}section.blk{padding:80px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+.mbox .mi{aspect-ratio:auto!important;overflow:hidden;display:block!important}.mbox .mi img{position:static!important;width:100%!important;height:auto!important;max-height:62vh;aspect-ratio:1/1;object-fit:cover;margin:0 auto}
+.brands-shop{padding:36px 20px 8px;max-width:1200px;margin:0 auto}.bs-h{font-size:clamp(22px,3vw,30px);margin:0 0 16px}.bs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.bs{justify-content:center;background:#17171a;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px 12px;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;color:#fff;font:inherit;transition:border-color .2s,transform .2s}
+.bs:hover,.bs:focus-visible{border-color:#ffbe00;transform:translateY(-2px)}.bs b{font-family:Poppins;font-weight:800;letter-spacing:.06em;font-size:15px;text-transform:uppercase}.bs span{font-size:12px;color:#a2a2a3}
+@media(max-width:600px){.bs-grid{grid-template-columns:repeat(3,1fr)}.bs{padding:12px 6px}.bs b{font-size:12px}}
+.bfil{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;margin-top:10px;border-top:1px solid rgba(255,255,255,.08);scrollbar-width:none;-webkit-overflow-scrolling:touch}.bfil::-webkit-scrollbar{display:none}
+.bfil button{flex:0 0 auto;background:transparent;border:1px solid rgba(255,255,255,.14);color:#c9c9cc;border-radius:999px;padding:9px 16px;font:600 13px Poppins,sans-serif;letter-spacing:.04em;cursor:pointer;min-height:40px}
+.bfil button.on{background:#ffbe00;color:#0b0b0d;border-color:#ffbe00}
+.blogo{height:30px;width:auto;max-width:80px;object-fit:contain}.bfil .blogo{height:18px;margin-right:6px;vertical-align:middle}.bfil button{display:inline-flex;align-items:center}
+.ny{position:relative;overflow:hidden;margin:28px 16px;border-radius:22px;background:radial-gradient(120% 140% at 50% 0%,#2a2208 0%,#121214 55%,#0b0b0d 100%);border:1px solid rgba(255,190,0,.45);text-align:center;padding:38px 20px 32px;box-shadow:0 0 0 1px rgba(255,190,0,.08),0 20px 60px rgba(255,190,0,.12)}
+@media(min-width:900px){.ny{max-width:1100px;margin:40px auto}}
+#nyfx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.ny-in{position:relative}
+.ny-k{font:700 13px Poppins;letter-spacing:.28em;text-transform:uppercase;color:#ffbe00;margin:0 0 10px;animation:nyGlow 2.4s ease-in-out infinite}
+.ny-h{font:800 italic clamp(30px,6vw,52px)/1.05 Poppins;margin:0;color:#fff}.ny-h em{color:#ffbe00;font-style:italic;display:inline-block;animation:nyPop 1.6s cubic-bezier(.3,1.6,.5,1) infinite}
+.ny-p{color:#c9c9cc;margin:12px auto 18px;max-width:440px}
+.ny-t{display:inline-flex;align-items:center;gap:6px;font:800 40px Poppins;color:#fff;margin-bottom:18px}.ny-t b{background:#17171a;border:1px solid rgba(255,190,0,.35);border-radius:12px;padding:6px 12px;min-width:74px;font-variant-numeric:tabular-nums}.ny-t i{color:#ffbe00;font-style:normal;animation:nyBlink 1s steps(1) infinite}
+.ny-b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:#ffbe00;color:#0b0b0d;font:700 16px Poppins;text-decoration:none;box-shadow:0 0 0 0 rgba(255,190,0,.6);animation:nyPulse 2s infinite}
+.ny.done .ny-t,.ny.done .ny-h em{opacity:.35;animation:none}.ny.done .ny-b{animation:none}
+@keyframes nyGlow{50%{text-shadow:0 0 18px rgba(255,190,0,.8)}}@keyframes nyPop{0%,100%{transform:scale(1)}50%{transform:scale(1.08) rotate(-2deg)}}@keyframes nyBlink{50%{opacity:0}}@keyframes nyPulse{70%{box-shadow:0 0 0 16px rgba(255,190,0,0)}100%{box-shadow:0 0 0 0 rgba(255,190,0,0)}}
+@media(prefers-reduced-motion:reduce){.ny *{animation:none!important}}
+.hstats{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:10px!important;width:100%!important;max-width:560px;border-top:0!important;padding-top:0!important;margin-top:36px!important}
+.hstats>div{position:relative;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px 10px 14px;text-align:center;overflow:hidden}
+.hstats>div::before{content:"";position:absolute;top:0;left:20%;right:20%;height:2px;background:linear-gradient(90deg,transparent,#ffbe00,transparent)}
+.hstats .hi{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,190,0,.12);color:#ffbe00;margin-bottom:8px}.hstats .hi svg{width:20px;height:20px}
+.hstats b{font:800 22px/1.1 Poppins!important;color:#fff;letter-spacing:-.01em}.hstats span{display:block;margin-top:4px;font-size:12px!important;line-height:1.3;color:#a2a2a3}
+@media(min-width:900px){.hstats b{font-size:26px!important}.hstats>div{padding:20px 14px}}
+/* audit fixes: tap targets ≥40px, focus rings */
+.lang button{min-width:40px;min-height:40px}.callbtn{min-width:40px;min-height:40px}
+.dots button{position:relative}.dots button::after{content:"";position:absolute;inset:-18px -6px}
+footer a{display:inline-flex;align-items:center;min-height:40px}
+nav a{display:inline-flex;align-items:center;min-height:40px}
+.logo,a.logo{min-height:40px;display:inline-flex;align-items:center}
+:focus-visible{outline:2px solid #ffbe00!important;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(max-width:600px){.lang button{min-width:31px!important;padding:0 4px!important;font-size:12px}.lang{gap:0!important}.logo svg,.logo img{max-width:104px}}
+.mgal{display:flex;gap:8px;overflow-x:auto;padding:10px 16px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.mgal::-webkit-scrollbar{display:none}
+.mgal button{flex:0 0 auto;width:76px;height:56px;padding:0;border-radius:10px;overflow:hidden;border:2px solid transparent;background:#17171a;cursor:pointer}
+.mgal button.on{border-color:#ffbe00}.mgal img{width:100%;height:100%;object-fit:cover;display:block}
+.mbox .mi img{object-fit:contain!important;background:#0b0b0d}
+.pold{color:#5a4300;font-weight:600;text-decoration:line-through;text-decoration-color:#e53935;font-size:.85em}.poff{font-style:normal;font:700 11px Poppins;background:#e53935;color:#fff;border-radius:999px;padding:2px 7px;margin-left:4px}.ny-t{font-size:clamp(22px,6.5vw,40px);gap:4px;flex-wrap:nowrap}.ny-t b{padding:8px 10px!important;min-width:0!important;width:auto!important}.ny-t i{font-size:.7em}</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cc9600"/><stop offset=".4" stop-color="#ffd54d"/><stop offset=".65" stop-color="#ffbe00"/><stop offset="1" stop-color="#cc9600"/></linearGradient></defs></svg>
+
+<header id="hdr"><div class="c">
+ <a href="#top" aria-label="Royalty GT home"><img src="logo.svg" alt="Royalty GT Car Rental"></a>
+ <nav class="nav" id="nav"><a href="#fleet" data-t="nav_fleet"></a><a href="#services" data-t="sv_l"></a><a href="#loyalty" data-t="loy_l"></a><a href="#faq" data-t="faq_l"></a><a href="#contact" data-t="ct_h"></a></nav>
+ <div class="hr"><div class="lang" id="lang" role="group" aria-label="Language"></div><a class="callbtn" href="tel:+971522218852" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span dir="ltr">052 221 8852</span></a></div>
+</div></header>
+
+<section class="hero" id="top">
+ <div class="bg" role="img" aria-label="Dubai skyline at night"></div>
+ <div class="burj" aria-hidden="true"><svg viewBox="0 -20 200 830" preserveAspectRatio="xMidYMax meet">
+<defs><linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff2c2"/><stop offset=".5" stop-color="#ffbe00"/><stop offset="1" stop-color="#b38500"/></linearGradient>
+<linearGradient id="bf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffbe00" stop-opacity=".18"/><stop offset="1" stop-color="#ffbe00" stop-opacity="0"/></linearGradient></defs>
+<path class="bfill" d="M101.0,0 L101.0,80 L101.4,80 L101.4,120 L103.0,120 L103.0,160 L105.0,160 L105.0,200 L107.5,200 L107.5,240 L110.0,240 L110.0,285 L113.0,285 L113.0,330 L116.5,330 L116.5,375 L120.0,375 L120.0,420 L124.0,420 L124.0,470 L128.5,470 L128.5,520 L133.5,520 L133.5,575 L139.0,575 L139.0,630 L145.0,630 L145.0,690 L152.0,690 L152.0,750 L160.0,750 L160.0,800 L166.0,800 L34.0,800 L40.0,800 L40.0,750 L48.0,750 L48.0,690 L55.0,690 L55.0,630 L61.0,630 L61.0,575 L66.5,575 L66.5,520 L71.5,520 L71.5,470 L76.0,470 L76.0,420 L80.0,420 L80.0,375 L83.5,375 L83.5,330 L87.0,330 L87.0,285 L90.0,285 L90.0,240 L92.5,240 L92.5,200 L95.0,200 L95.0,160 L97.0,160 L97.0,120 L98.6,120 L98.6,80 L99.0,80 L99.0,0 Z" fill="url(#bf)"/>
+<path class="bdraw" d="M101.0,0 L101.0,80 L101.4,80 L101.4,120 L103.0,120 L103.0,160 L105.0,160 L105.0,200 L107.5,200 L107.5,240 L110.0,240 L110.0,285 L113.0,285 L113.0,330 L116.5,330 L116.5,375 L120.0,375 L120.0,420 L124.0,420 L124.0,470 L128.5,470 L128.5,520 L133.5,520 L133.5,575 L139.0,575 L139.0,630 L145.0,630 L145.0,690 L152.0,690 L152.0,750 L160.0,750 L160.0,800 L166.0,800 L34.0,800 L40.0,800 L40.0,750 L48.0,750 L48.0,690 L55.0,690 L55.0,630 L61.0,630 L61.0,575 L66.5,575 L66.5,520 L71.5,520 L71.5,470 L76.0,470 L76.0,420 L80.0,420 L80.0,375 L83.5,375 L83.5,330 L87.0,330 L87.0,285 L90.0,285 L90.0,240 L92.5,240 L92.5,200 L95.0,200 L95.0,160 L97.0,160 L97.0,120 L98.6,120 L98.6,80 L99.0,80 L99.0,0 Z" fill="none" stroke="url(#bg2)" stroke-width="1.4" pathLength="1"/>
+<path class="bdraw b2" d="M95.0,160 L105.0,160 M92.5,200 L107.5,200 M90.0,240 L110.0,240 M87.0,285 L113.0,285 M83.5,330 L116.5,330 M80.0,375 L120.0,375 M76.0,420 L124.0,420 M71.5,470 L128.5,470 M66.5,520 L133.5,520 M61.0,575 L139.0,575 M55.0,630 L145.0,630 M48.0,690 L152.0,690 M40.0,750 L160.0,750 M34.0,800 L166.0,800" fill="none" stroke="#ffbe00" stroke-opacity=".35" stroke-width=".7" pathLength="1"/>
+<path class="bdraw b3" d="M94.2,285 L94.2,800 M105.8,285 L105.8,800 M89.2,420 L89.2,800 M110.8,420 L110.8,800 M82.5,575 L82.5,800 M117.5,575 L117.5,800 M73.0,750 L73.0,800 M127.0,750 L127.0,800" fill="none" stroke="#ffbe00" stroke-opacity=".28" stroke-width=".7" pathLength="1"/>
+<g class="rise"><circle cx="100" cy="800" r="2.4" fill="#fff1c4"/><circle cx="100" cy="800" r="7" fill="#f3dc9c" opacity=".25"/></g>
+<g class="rise r2"><circle cx="100" cy="800" r="1.8" fill="#fff1c4"/></g>
+<circle class="beacon" cx="100" cy="-6" r="3" fill="#ff5b4a"/><circle class="beacon halo" cx="100" cy="-6" r="10" fill="#ff5b4a" opacity=".25"/>
+</svg></div>
+ <svg class="sw tl" viewBox="0 0 600 300" aria-hidden="true"><path d="M0 0 H330 L60 300 H0 Z" fill="url(#gg)" opacity=".95"/><path d="M370 0 H425 L125 300 H85 Z" fill="url(#gg)" opacity=".7"/><path d="M462 0 H476 L196 300 H183 Z" fill="url(#gg)" opacity=".55"/></svg>
+ <div class="dust" id="dust"></div>
+ <div class="streaks" id="streaks"></div>
+ <div class="c">
+  <div>
+   <span class="eyebrow fx" style="animation-delay:.2s" data-t="eyebrow"></span>
+   <h1 id="h1" class="dirt"><span data-t="h1a"></span> <span class="gold" data-t="h1b"></span></h1>
+   <p class="sub fx" style="animation-delay:1s" data-t="hero_sub"></p>
+   <div class="ctas fx" style="animation-delay:1.2s">
+    <a class="btn btn-p" data-wa target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg><span data-t="book_wa"></span></a>
+    <a class="btn btn-s" href="#fleet"><span data-t="see_fleet"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+   </div>
+   <div class="hstats fx" style="animation-delay:1.4s">
+    <div><i class="hi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></i><b>0 AED</b><span data-t="f1t"></span></div>
+    <div><i class="hi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.5-5h9L18 17"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/><path d="M8 12l1.5-3h5L16 12"/></svg></i><b data-to="38">38</b><span data-t="fd2"></span></div>
+    <div><i class="hi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg></i><b data-t="f2t"></b><span data-t="f2s"></span></div>
+   </div>
+  </div>
+  <div class="feature-wrap">
+   <button class="feature" id="feat" aria-label=""><img id="fimg" alt=""><div class="fcap"><div style="text-align:start"><b id="fname"></b><span id="fsub"></span></div><span class="btn btn-p btn-sm" data-t="details"></span></div></button>
+   <div class="dots" id="dots"></div>
+  </div>
+ </div>
+</section>
+<section class="ny" id="ny" aria-label="New Year offer"><canvas id="nyfx" aria-hidden="true"></canvas><div class="ny-in">
+<p class="ny-k" data-ny="k">Happy New Year 2027</p>
+<h2 class="ny-h"><span data-ny="h">Flash sale</span> <em>15% OFF</em></h2>
+<p class="ny-p" data-ny="p">Book on WhatsApp within 15 minutes and get 15% off your rental.</p>
+<div class="ny-t" id="nyt" role="timer" aria-live="off"><b id="nyd">00</b><i>:</i><b id="nyh">00</b><i>:</i><b id="nym">00</b><i>:</i><b id="nys">00</b></div>
+<a class="ny-b" id="nyb" href="#" target="_blank" rel="noopener" data-ny="b">Claim 15% on WhatsApp</a></div></section>
+
+
+<div class="trust"><div class="c"><span><b>5.0</b> <i class="stars">★★★★★</i> <em data-t="tr1"></em></span><span data-t="f1"></span><span data-t="f2"></span><span data-t="tr4"></span><span class="tt"><i class="tabby">tabby</i><i class="tamara">tamara</i></span></div></div>
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+<section class="brands-shop" id="brands"><div class="wrap"><h2 class="bs-h" data-i="bshop">Shop by brand</h2><div class="bs-grid" id="bsg"></div></div></section>
+<section class="rail-wrap" aria-label="Top picks"><div class="c"><div class="rh"><div><span class="eyebrow" data-t="top_l"></span><h2 data-t="top_h"></h2></div><span class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 7 3 12l5 5M16 7l5 5-5 5"/></svg><span data-t="drag"></span></span></div></div>
+<div class="rail" id="rail"></div></section>
+<section class="blk" id="fleet"><div class="c">
+ <div class="sh reveal"><div><span class="eyebrow" data-t="fleet_word"></span><h2 data-t="fleet_h"></h2><p data-t="fleet_p"></p></div><div class="filters" id="filters" role="group"></div></div>
+ <div class="grid" id="grid"></div>
+ <div class="more" id="moreWrap"><button class="btn btn-s" id="more"></button></div>
+ <p class="note" data-t="note"></p>
+</div></section>
+
+<section class="blk" id="driver"><div class="c">
+ <div class="sh reveal"><div><span class="eyebrow" data-t="drv_l"></span><h2 data-t="drv_h"></h2><p data-t="drv_p"></p></div></div>
+ <div class="opts">
+  <div class="opt reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v6.5M4.5 15.5l5.3-2M19.5 15.5l-5.3-2"/></svg><h3 data-t="o1"></h3><p data-t="o1p"></p><a class="btn btn-s" href="#fleet"><span data-t="see_fleet"></span></a></div>
+  <div class="opt reveal featured"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2M9 14l3 3 3-3"/></svg><h3 data-t="o2"></h3><p data-t="o2p"></p><ul><li data-t="o2a"></li><li data-t="o2c"></li><li data-t="o2d"></li></ul><a class="btn btn-p" data-wad target="_blank" rel="noopener"><span data-t="o2b"></span></a></div>
+ </div>
+</div></section>
+<section class="blk" id="services"><div class="c">
+ <div class="sh reveal"><div><span class="eyebrow" data-t="sv_l"></span><h2 data-t="sv_h"></h2></div></div>
+ <div class="svgrid">
+  <a class="sv reveal" data-wad target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg><b data-t="o2"></b><span data-t="sv1"></span></a>
+  <a class="sv reveal" data-wa target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 16l20-6-3-3-6 2-6-5-2 1 4 6-4 1-2-2-1 1z"/><path d="M3 21h18"/></svg><b data-t="sv2t"></b><span data-t="sv2"></span></a>
+  <a class="sv reveal" data-wa target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><b data-t="sv3t"></b><span data-t="sv3"></span></a>
+  <a class="sv reveal" data-wa target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><b data-t="sv4t"></b><span data-t="sv4"></span></a>
+ </div>
+</div></section>
+<section class="blk" id="insta"><div class="c ig reveal">
+ <div><span class="eyebrow">Instagram</span><h2 data-t="ig_h"></h2><p data-t="ig_p"></p>
+  <div class="ctas"><a class="btn btn-p" href="https://www.instagram.com/reel/DghxKpbqj64/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span data-t="ig_b"></span></a><a class="btn btn-s" href="https://www.instagram.com/royaltygtcarrental" target="_blank" rel="noopener"><span>@royaltygtcarrental</span></a></div></div>
+ <a class="reel" href="https://www.instagram.com/reel/DghxKpbqj64/" target="_blank" rel="noopener" aria-label="Watch Royalty GT reel on Instagram">
+  <img src="img/c9.jpg" alt=""><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="rcap"><b>royaltygtcarrental</b><span data-t="ig_cap"></span></span><span class="igbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span></a>
+</div></section>
+<section class="blk" id="loyalty"><div class="c loy">
+ <div class="reveal"><span class="eyebrow" data-t="loy_l"></span><h2 data-t="loy_h"></h2><p data-t="loy_p"></p>
+  <div class="card-vip" aria-hidden="true"><img src="logo.svg" alt=""><span class="chip"></span><span class="tier">ROYALTY CLUB</span></div></div>
+ <div class="perks">
+  <div class="perk reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg><b data-t="lp1"></b><span data-t="lp1s"></span></div>
+  <div class="perk reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M12 7v13M3 11h18M12 7c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1"/></svg><b data-t="lp2"></b><span data-t="lp2s"></span></div>
+  <div class="perk reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 18 3 8l5 4 4-7 4 7 5-4-1 10z"/></svg><b data-t="lp3"></b><span data-t="lp3s"></span></div>
+  <div class="perk reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12l5 5L20 7"/></svg><b data-t="lp4"></b><span data-t="lp4s"></span></div>
+ </div>
+</div></section>
+<section class="blk" id="book"><div class="c how">
+ <div class="reveal">
+  <span class="eyebrow" data-t="how_l"></span>
+  <h2 style="font-size:clamp(32px,4vw,48px);margin-top:10px" data-t="how_h"></h2>
+  <p style="color:var(--ink2);margin-top:12px" data-t="how_p"></p>
+  <div class="steps" style="margin-top:28px">
+   <div class="step"><span class="n">01</span><div><b data-t="r1"></b><span data-t="st1p"></span></div></div>
+   <div class="step"><span class="n">02</span><div><b data-t="r2"></b><span data-t="st2p"></span></div></div>
+   <div class="step"><span class="n">03</span><div><b data-t="r3"></b><span data-t="st3p"></span></div></div>
+  </div>
+ </div>
+ <div class="panel reveal">
+  <h3 data-t="inc_t"></h3>
+  <div class="inc">
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-t="p1"></span></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-t="p2"></span></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-t="p3"></span></div>
+  </div>
+  <div class="pays"><span class="tabby">tabby</span><span class="tamara">tamara</span></div>
+ </div>
+</div></section>
+
+<section class="blk" id="faq"><div class="c faqw">
+ <div class="reveal"><span class="eyebrow" data-t="faq_l"></span><h2 data-t="faq_h"></h2><p data-t="faq_p"></p></div>
+ <div class="faq reveal">
+  <details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+  <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+  <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+  <details><summary data-t="q4"></summary><p data-t="a4"></p></details>
+  <details><summary data-t="q5"></summary><p data-t="a5"></p></details>
+ </div>
+</div></section>
+<section class="blk" id="contact"><div class="c">
+ <div class="sh reveal"><div><span class="eyebrow" data-t="ct_h"></span><h2 data-t="ct_t"></h2></div></div>
+ <div class="ctg">
+  <a class="ctc reveal" data-wa target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span>WhatsApp</span><b dir="ltr">+971 52 221 8852</b></a>
+  <a class="ctc reveal" href="tel:+971522218852"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-t="call"></span><b dir="ltr">052 221 8852</b></a>
+  <a class="ctc reveal" href="mailto:royaltygtcarrentalllc@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span><b>royaltygtcarrentalllc@gmail.com</b></a>
+  <a class="ctc reveal" href="https://maps.app.goo.gl/YvJ5RKyoVNS9yT8QA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-t="office"></span><b>43 6C St, Al Khabaisi, Deira</b></a>
+ </div>
+</div></section>
+<section class="zero reveal"><div class="c"><h2 class="dirt" data-t="zero"></h2><div class="pays2"><span class="tabby">tabby</span><span class="tamara">tamara</span></div></div></section>
+<footer><div class="c fgrid">
+ <div><img src="logo.svg" alt="Royalty GT" style="height:44px;width:auto;align-self:flex-start"><p class="fdesc" data-t="foot"></p>
+  <div class="soc"><a href="https://www.instagram.com/royaltygtcarrental" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="https://www.facebook.com/royaltygtcarrental" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a><a href="https://www.snapchat.com/@royaltygtcars" target="_blank" rel="noopener" aria-label="Snapchat"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c3 0 5 2.2 5 5v2.2l1.6-.5c.6 0 .9.6.5 1-.5.5-1.8.9-2.1 1.1.4 1.6 2 3 3.6 3.4.4.1.4.6 0 .8-.7.3-1.6.4-2 .6-.2.5-.2 1-.7 1-.6 0-1.3-.3-2.3 0-1 .3-1.6 1.4-3.6 1.4s-2.6-1.1-3.6-1.4c-1-.3-1.7 0-2.3 0-.5 0-.5-.5-.7-1-.4-.2-1.3-.3-2-.6-.4-.2-.4-.7 0-.8 1.6-.4 3.2-1.8 3.6-3.4-.3-.2-1.6-.6-2.1-1.1-.4-.4-.1-1 .5-1l1.6.5V8c0-2.8 2-5 5-5z"/></svg></a><a href="https://www.tiktok.com/@royalty.gt.car.re" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.4 2.2 1.8 3.6 4 3.9v3.3c-1.5 0-2.9-.5-4-1.2v6.2A6 6 0 1 1 10 9.3v3.4a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg></a></div></div>
+ <div><h3 data-h4 data-t="sv_l"></h3><a href="#driver" data-t="o2"></a><a href="#services" data-t="sv2t"></a><a href="#services" data-t="sv3t"></a><a href="#services" data-t="sv4t"></a></div>
+ <div><h3 data-h4 data-t="ct_h"></h3><a href="tel:+971522218852" dir="ltr">+971 52 221 8852</a><a href="mailto:royaltygtcarrentalllc@gmail.com">royaltygtcarrentalllc@gmail.com</a><span>43 6C Street, Al Khabaisi, Deira, Dubai</span></div>
+</div><div class="c fbot"><span>© 2026 Royalty GT Car Rental LLC</span></div></footer>
+
+<a class="wa" aria-label="WhatsApp" data-wa target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg></a>
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gT"><form class="gbox" id="gForm" novalidate>
+ <button type="button" class="mx" id="gClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+ <h3 id="gT" data-t="g_t"></h3><p data-t="g_p"></p>
+ <div class="fld"><label for="gE" data-t="g_e"></label><input id="gE" type="email" autocomplete="email" placeholder="name@email.com"><span class="err" id="gEe" aria-live="polite"></span></div>
+ <div class="fld"><label for="gP" data-t="g_ph"></label><input id="gP" type="tel" autocomplete="tel" placeholder="+971 50 123 4567"><span class="err" id="gPe" aria-live="polite"></span></div>
+ <button class="btn btn-p" type="submit"><span data-t="g_b"></span></button>
+ <p class="fine" data-t="g_f"></p>
+</form></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mName"><div class="mbox">
+ <button class="mx" id="mClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+ <div class="mi"><img id="mImg" alt=""></div>
+ <div class="mt">
+  <div><span class="eyebrow" style="color:#8a6a2c" id="mCat"></span><h3 id="mName" style="margin-top:6px"></h3></div>
+  <div class="mk">
+   <div><b><span id="n1">0</span><small> s</small></b>0–100 km/h</div>
+   <div><b id="n2">0</b><span data-t="s2"></span> (<span data-t="hp"></span>)</div>
+   <div><b><span id="n4">0</span><small> km/h</small></b><span data-t="top"></span></div>
+  </div>
+  <div id="mPrice"></div>
+  <div class="spec"><h3 data-h4 data-t="specs"></h3><dl id="mSpec"></dl></div>
+  <div class="mtags"><h3 data-h4 data-t="feat"></h3><div class="tags" id="mTags"></div></div>
+  <div class="dtog" role="group" id="dtog"><button data-dm="0" class="on" data-t="o1"></button><button data-dm="1" data-t="o2"></button></div>
+  <a class="btn btn-p" id="mBook" target="_blank" rel="noopener"><span data-t="book_car"></span></a>
+  <div class="mnav"><button class="btn btn-d btn-sm" id="mPrev" data-t="prev"></button><button class="btn btn-d btn-sm" id="mNext" data-t="next"></button></div>
+ </div>
+</div></div>
+
+<script>
+const WA="971522218852";
+const T={
+en:{nav_fleet:"Fleet",nav_how:"How to book",nav_brand:"Brand",hero_line:"Royalty GT Car Rental.",hero_line2:"Our own fleet in Dubai, never brokered.",hero_h1:"Luxury cars in Dubai.",hero_h1b:"Zero deposit.",f1t:"Deposit",f1:"No deposit, no card block",f2t:"Delivery",f2:"Free to your door in Dubai",f3t:"Insurance",f3:"Full cover on every car",see_fleet:"See the fleet",fleet_l:"The fleet, car by car",fleet_h:"38 cars we own and look after ourselves",fleet_p:"We are not a broker, so each car is one of a kind in our garage. Popular cars book out fast, so message us early.",note:"0–100 km/h and power are approximate manufacturer figures.",our_car:"Our car",s1:"0–100 km/h",s2:"Power",hp:"hp",s3:"Seats",book_car:"Book this car on WhatsApp",how_l:"How to book",how_h:"Three messages and the car is at your door",how_p:"Booking happens on WhatsApp. Pay in full or split it with Tabby or Tamara.",st1:"Pick a car",st1p:"Browse the fleet and tap Book.",st2:"Send the details",st2p:"Car, pick-up date and time, rental duration.",st3:"We deliver",st3p:"Free to your home, hotel or office in Dubai.",p1:"Free delivery & collection across Dubai",p2:"Full insurance included on all vehicles",p3:"No deposit · No security deposit · No credit card block",p4:"Pay with Tabby or Tamara",send:"To book, please send us:",r1:"Preferred car",r2:"Pick-up date & time",r3:"Rental duration",book_wa:"Book on WhatsApp",brand_l:"The brand",brand_h:"A refined crown, black and royal gold",brand_p:"A cleaner crown with three jewelled points over a spaced wordmark. Onyx and studio greys carry the cars; gold is kept for one accent at a time.",foot:"Thank you for choosing Royalty GT Car Rental",wa:"WhatsApp",msg:"Hello Royalty GT, I'd like to book a car.\nPreferred car: {car}\nPick-up date & time: \nRental duration: ",all:"All",SUV:"SUV",Sports:"Sports",Luxury:"Luxury",Convertible:"Convertible",Economy:"Economy"},
+ar:{nav_fleet:"الأسطول",nav_how:"طريقة الحجز",nav_brand:"الهوية",hero_line:"رويالتي جي تي لتأجير السيارات.",hero_line2:"أسطولنا الخاص في دبي، لسنا وسطاء.",hero_h1:"سيارات فاخرة في دبي.",hero_h1b:"بدون وديعة.",f1t:"الوديعة",f1:"بدون وديعة وبدون حجز على البطاقة",f2t:"التوصيل",f2:"مجانًا حتى بابك في دبي",f3t:"التأمين",f3:"تأمين شامل على جميع السيارات",see_fleet:"شاهد الأسطول",fleet_l:"الأسطول، سيارة تلو الأخرى",fleet_h:"38 سيارة نملكها ونعتني بها بأنفسنا",fleet_p:"لسنا وسطاء، فكل سيارة فريدة في مرآبنا. السيارات المطلوبة تُحجز بسرعة، فراسلنا مبكرًا.",note:"زمن التسارع والقوة أرقام تقريبية من المصنّع.",our_car:"سيارتنا",s1:"0–100 كم/س",s2:"القوة",hp:"حصان",s3:"المقاعد",book_car:"احجز هذه السيارة عبر واتساب",how_l:"طريقة الحجز",how_h:"ثلاث رسائل والسيارة عند بابك",how_p:"الحجز عبر واتساب. ادفع كاملًا أو قسّط مع تابي أو تمارا.",st1:"اختر سيارة",st1p:"تصفّح الأسطول واضغط احجز.",st2:"أرسل التفاصيل",st2p:"السيارة، تاريخ ووقت الاستلام، مدة الإيجار.",st3:"نوصلها إليك",st3p:"مجانًا إلى منزلك أو فندقك أو مكتبك في دبي.",p1:"التوصيل والاستلام مجانًا داخل دبي",p2:"جميع السيارات مشمولة بتأمين شامل للحوادث",p3:"بدون وديعة · بدون تأمين · بدون حجز مبلغ على البطاقة",p4:"ادفع عبر تابي أو تمارا",send:"للحجز، يرجى تزويدنا بـ:",r1:"نوع السيارة المطلوبة",r2:"تاريخ ووقت الاستلام",r3:"مدة الإيجار",book_wa:"احجز عبر واتساب",brand_l:"الهوية",brand_h:"تاج مُنقّح بالأسود والذهبي الملكي",brand_p:"تاج أنظف بثلاث نقاط مرصّعة فوق اسم متباعد الحروف. الأسود والرمادي يبرزان السيارات، والذهبي لمسة واحدة في كل مرة.",foot:"شكرًا لاختياركم رويالتي جي تي لتأجير السيارات",wa:"واتساب",msg:"مرحبًا رويالتي جي تي، أود حجز سيارة.\nالسيارة المطلوبة: {car}\nتاريخ ووقت الاستلام: \nمدة الإيجار: ",all:"الكل",SUV:"دفع رباعي",Sports:"رياضية",Luxury:"فاخرة",Convertible:"مكشوفة",Economy:"اقتصادية"},
+ru:{nav_fleet:"Автопарк",nav_how:"Как забронировать",nav_brand:"Бренд",hero_line:"Royalty GT Car Rental.",hero_line2:"Собственный автопарк в Дубае, без посредников.",hero_h1:"Люксовые авто в Дубае.",hero_h1b:"Без депозита.",f1t:"Депозит",f1:"Без депозита и блокировки карты",f2t:"Доставка",f2:"Бесплатно до двери по Дубаю",f3t:"Страховка",f3:"Полная страховка на каждый автомобиль",see_fleet:"Смотреть автопарк",fleet_l:"Автопарк, машина за машиной",fleet_h:"38 автомобилей, которыми мы владеем сами",fleet_p:"Мы не брокер: каждая машина у нас в единственном экземпляре. Популярные модели разбирают быстро — пишите заранее.",note:"Разгон 0–100 км/ч и мощность — приблизительные данные производителя.",our_car:"Наш автомобиль",s1:"0–100 км/ч",s2:"Мощность",hp:"л.с.",s3:"Мест",book_car:"Забронировать в WhatsApp",how_l:"Как забронировать",how_h:"Три сообщения — и машина у вашей двери",how_p:"Бронирование через WhatsApp. Оплата полностью или в рассрочку через Tabby или Tamara.",st1:"Выберите авто",st1p:"Листайте автопарк и нажмите «Забронировать».",st2:"Отправьте детали",st2p:"Автомобиль, дата и время получения, срок аренды.",st3:"Мы доставим",st3p:"Бесплатно к дому, отелю или офису в Дубае.",p1:"Бесплатная доставка и возврат по Дубаю",p2:"Полная страховка включена для всех автомобилей",p3:"Без депозита · Без залога · Без блокировки карты",p4:"Оплата через Tabby или Tamara",send:"Для бронирования отправьте нам:",r1:"Желаемый автомобиль",r2:"Дату и время получения",r3:"Срок аренды",book_wa:"Забронировать в WhatsApp",brand_l:"Бренд",brand_h:"Обновлённая корона, чёрный и королевское золото",brand_p:"Более чистая корона с тремя камнями над разреженным логотипом. Чёрный и графит подчёркивают автомобили, золото — один акцент за раз.",foot:"Спасибо, что выбрали Royalty GT Car Rental",wa:"WhatsApp",msg:"Здравствуйте, Royalty GT! Хочу забронировать автомобиль.\nАвтомобиль: {car}\nДата и время получения: \nСрок аренды: ",all:"Все",SUV:"Внедорожники",Sports:"Спорт",Luxury:"Люкс",Convertible:"Кабриолеты",Economy:"Эконом"},
+fr:{nav_fleet:"Flotte",nav_how:"Réserver",nav_brand:"Marque",hero_line:"Royalty GT Car Rental.",hero_line2:"Notre propre flotte à Dubaï, jamais de courtier.",hero_h1:"Voitures de luxe à Dubaï.",hero_h1b:"Zéro caution.",f1t:"Caution",f1:"Sans caution ni blocage de carte",f2t:"Livraison",f2:"Gratuite à votre porte à Dubaï",f3t:"Assurance",f3:"Tous risques sur chaque voiture",see_fleet:"Voir la flotte",fleet_l:"La flotte, voiture par voiture",fleet_h:"38 voitures qui nous appartiennent",fleet_p:"Nous ne sommes pas courtiers : chaque voiture est unique dans notre garage. Les plus demandées partent vite, écrivez-nous tôt.",note:"0–100 km/h et puissance : chiffres constructeur approximatifs.",our_car:"Notre voiture",s1:"0–100 km/h",s2:"Puissance",hp:"ch",s3:"Places",book_car:"Réserver sur WhatsApp",how_l:"Réserver",how_h:"Trois messages et la voiture est à votre porte",how_p:"La réservation se fait sur WhatsApp. Payez en une fois ou en plusieurs avec Tabby ou Tamara.",st1:"Choisissez",st1p:"Parcourez la flotte et touchez Réserver.",st2:"Envoyez les détails",st2p:"Voiture, date et heure de prise, durée.",st3:"Nous livrons",st3p:"Gratuitement à votre domicile, hôtel ou bureau à Dubaï.",p1:"Livraison et reprise gratuites dans tout Dubaï",p2:"Assurance tous risques incluse sur tous les véhicules",p3:"Sans caution · Sans dépôt de garantie · Sans blocage de carte",p4:"Payez avec Tabby ou Tamara",send:"Pour réserver, envoyez-nous :",r1:"La voiture souhaitée",r2:"La date et l'heure de prise",r3:"La durée de location",book_wa:"Réserver sur WhatsApp",brand_l:"La marque",brand_h:"Une couronne affinée, noir et or royal",brand_p:"Une couronne plus nette à trois pointes serties au-dessus d'un logotype espacé. Le noir et les gris portent les voitures ; l'or reste un seul accent à la fois.",foot:"Merci d'avoir choisi Royalty GT Car Rental",wa:"WhatsApp",msg:"Bonjour Royalty GT, je souhaite réserver une voiture.\nVoiture : {car}\nDate et heure de prise : \nDurée : ",all:"Toutes",SUV:"SUV",Sports:"Sport",Luxury:"Luxe",Convertible:"Cabriolets",Economy:"Économique"},
+de:{nav_fleet:"Flotte",nav_how:"Buchen",nav_brand:"Marke",hero_line:"Royalty GT Car Rental.",hero_line2:"Eigene Flotte in Dubai, kein Vermittler.",hero_h1:"Luxusautos in Dubai.",hero_h1b:"Ohne Kaution.",f1t:"Kaution",f1:"Keine Kaution, keine Kartensperre",f2t:"Lieferung",f2:"Kostenlos bis zur Tür in Dubai",f3t:"Versicherung",f3:"Vollkasko für jedes Auto",see_fleet:"Zur Flotte",fleet_l:"Die Flotte, Auto für Auto",fleet_h:"38 Autos in unserem eigenen Besitz",fleet_p:"Wir sind kein Vermittler, jedes Auto gibt es bei uns nur einmal. Beliebte Modelle sind schnell weg, schreiben Sie uns früh.",note:"0–100 km/h und Leistung sind ungefähre Herstellerangaben.",our_car:"Unser Auto",s1:"0–100 km/h",s2:"Leistung",hp:"PS",s3:"Sitze",book_car:"Per WhatsApp buchen",how_l:"Buchen",how_h:"Drei Nachrichten und das Auto steht vor der Tür",how_p:"Gebucht wird per WhatsApp. Zahlen Sie komplett oder in Raten mit Tabby oder Tamara.",st1:"Auto wählen",st1p:"Flotte ansehen und Buchen tippen.",st2:"Details senden",st2p:"Auto, Abholdatum und -zeit, Mietdauer.",st3:"Wir liefern",st3p:"Kostenlos zu Ihrem Zuhause, Hotel oder Büro in Dubai.",p1:"Kostenlose Lieferung und Abholung in ganz Dubai",p2:"Vollkaskoversicherung für alle Fahrzeuge inklusive",p3:"Keine Kaution · Keine Sicherheitsleistung · Keine Kartensperre",p4:"Zahlen mit Tabby oder Tamara",send:"Zum Buchen senden Sie uns:",r1:"Gewünschtes Auto",r2:"Abholdatum und -zeit",r3:"Mietdauer",book_wa:"Per WhatsApp buchen",brand_l:"Die Marke",brand_h:"Eine verfeinerte Krone, Schwarz und Königsgold",brand_p:"Eine klarere Krone mit drei Juwelenspitzen über einem gesperrten Schriftzug. Schwarz und Studiograu tragen die Autos, Gold bleibt ein einzelner Akzent.",foot:"Danke, dass Sie Royalty GT Car Rental gewählt haben",wa:"WhatsApp",msg:"Hallo Royalty GT, ich möchte ein Auto buchen.\nAuto: {car}\nAbholdatum und -zeit: \nMietdauer: ",all:"Alle",SUV:"SUV",Sports:"Sport",Luxury:"Luxus",Convertible:"Cabrios",Economy:"Kompakt"}};
+const TAG={icon:["Dubai icon","أيقونة دبي","Икона Дубая","Icône de Dubaï","Dubai-Ikone"],bespoke:["Tiffany interior","مقصورة تيفاني","Салон Tiffany","Intérieur Tiffany","Tiffany-Interieur"],v8:["V8 power","قوة V8","Мощь V8","Puissance V8","V8-Kraft"],chauffeur:["Chauffeur-class comfort","راحة كبار الشخصيات","Комфорт VIP-класса","Confort de limousine","Chauffeur-Komfort"],open:["Open-top","سقف مكشوف","Открытый верх","Décapotable","Offen fahren"],performance:["Sports performance","أداء رياضي","Спортивная динамика","Performances sportives","Sportliche Leistung"],super:["Supercar","سيارة خارقة","Суперкар","Supercar","Supersportwagen"],new:["2026 model","موديل 2026","Модель 2026","Modèle 2026","Modell 2026"],seven:["7+ seats","7 مقاعد أو أكثر","7+ мест","7 places et +","7+ Sitze"],offroad:["Desert ready","جاهزة للصحراء","Готов к пустыне","Prêt pour le désert","Wüstentauglich"],amg:["Hand-built AMG","AMG مصنوعة يدويًا","AMG ручной сборки","AMG fait main","Handgebauter AMG"],design:["Signature design","تصميم مميز","Фирменный дизайн","Design signature","Markantes Design"],muscle:["American muscle","عضلات أمريكية","Американский маслкар","Muscle car","US-Muscle-Car"],value:["Smart value","قيمة ذكية","Выгодный выбор","Bon rapport qualité","Clevere Wahl"],fun:["Fun to drive","متعة القيادة","Драйв","Plaisir de conduite","Fahrspaß"]};
+
+const SP=[["4.0L V8 biturbo",1000,240,"9AT","AWD",5,3],["4.0L V8 biturbo",1000,240,"9AT","AWD",5,3],["4.0L V8 biturbo",850,220,"9AT","AWD",5,3],["4.4L V8 twin-turbo",750,250,"8AT","AWD",5,4],["3.0L I6 twin-turbo",650,250,"8AT","AWD",2,2],["6.2L V8",637,312,"8DCT","RWD",2,2],["6.2L V8",624,180,"10AT","4WD",5,4],["3.0L I6 turbo hybrid",550,242,"8AT","AWD",5,3],["4.0L V8 biturbo",700,250,"9AT","AWD",4,3],["3.0L I6 turbo",520,250,"8AT","RWD",4,3],["3.0L I6 turbo hybrid",560,250,"9AT","AWD",5,3],["3.0L I6 turbo hybrid",550,191,"8AT","AWD",5,3],["2.5L I5 turbo",500,250,"7DCT","AWD",4,2],["6.2L V8",624,180,"10AT","4WD",5,4],["3.5L V6 twin-turbo",700,210,"9AT","4WD",5,4],["2.0L I4 turbo",500,250,"8DCT","AWD",4,2],["3.0L I6 turbo",500,250,"8AT","AWD",5,3],["3.0L I6 turbo",500,250,"8AT","AWD",5,3],["2.0L I4 turbo",400,240,"9AT","AWD",5,3],["6.2L V8",624,180,"10AT","4WD",5,4],["2.0L I4 turbo",400,250,"8AT","RWD",2,2],["2.0L I4 turbo",400,250,"8AT","RWD",4,3],["2.0L I4 turbo",365,217,"8AT","AWD",5,3],["2.0L I4 turbo",400,250,"8AT","RWD",2,2],["5.3L V8",519,180,"10AT","4WD",5,4],["2.3L I4 turbo",475,233,"10AT","RWD",2,2],["1.5L I4 turbo hybrid",300,241,"9AT","RWD",4,2],["2.0L I4 turbo",350,250,"8DCT","FWD",4,2],["1.5L I4 turbo hybrid",300,241,"9AT","RWD",4,2],["2.0L I4 turbo",400,250,"9AT","RWD",2,2],["5.6L V8",560,210,"7AT","4WD",5,4],["2.0L I4 turbo",350,250,"8AT","RWD",4,3],["2.0L I4 turbo",400,240,"10AT","RWD",2,2],["2.0L I4 turbo",390,180,"7DCT","AWD",5,3],["1.3L I4 turbo",250,225,"7DCT","FWD",4,2],["1.5L I4 turbo",250,232,"7DCT","FWD",4,2],["1.5L I4 turbo",250,180,"CVT","FWD",5,2],["2.0L I4 turbo",300,230,"7DCT","FWD",2,1]];
+const L2={
+en:{engine:"Engine",torque:"Torque",top:"Top speed",trans:"Gearbox",drive:"Drive",doors:"Doors",bags:"Large bags",specs:"Specifications",details:"Details",feat:"Highlights",incl:"Included with this car",eyebrow:"Own fleet · Not a broker",auto:"Automatic"},
+ar:{engine:"المحرك",torque:"العزم",top:"السرعة القصوى",trans:"ناقل الحركة",drive:"الدفع",doors:"الأبواب",bags:"حقائب كبيرة",specs:"المواصفات",details:"التفاصيل",feat:"المميزات",incl:"مشمول مع هذه السيارة",eyebrow:"أسطولنا الخاص · لسنا وسطاء",auto:"أوتوماتيك"},
+ru:{engine:"Двигатель",torque:"Крутящий момент",top:"Макс. скорость",trans:"Коробка",drive:"Привод",doors:"Двери",bags:"Больших сумок",specs:"Характеристики",details:"Подробнее",feat:"Особенности",incl:"Включено",eyebrow:"Свой автопарк · Не брокер",auto:"Автомат"},
+fr:{engine:"Moteur",torque:"Couple",top:"Vitesse max",trans:"Boîte",drive:"Transmission",doors:"Portes",bags:"Grands bagages",specs:"Caractéristiques",details:"Détails",feat:"Points forts",incl:"Inclus avec cette voiture",eyebrow:"Notre propre flotte · Pas un courtier",auto:"Automatique"},
+de:{engine:"Motor",torque:"Drehmoment",top:"Höchstgeschw.",trans:"Getriebe",drive:"Antrieb",doors:"Türen",bags:"Große Koffer",specs:"Technische Daten",details:"Details",feat:"Highlights",incl:"Inklusive bei diesem Auto",eyebrow:"Eigene Flotte · Kein Vermittler",auto:"Automatik"}};
+
+const X={
+en:{h1a:"Rent a car in",h1b:"Dubai",hero_sub:"Luxury and sports cars from our own fleet, delivered free to your door. Full insurance and zero deposit on every rental.",fleet_word:"Our fleet",fleet_h:"Choose your car",f2t:"Free",f2s:"Delivery in Dubai",zero:"Zero deposit",band2:"Ready when you are.",more:"See all {n} cars",prev:"Previous",next:"Next",book:"Book"},
+ar:{h1a:"استأجر سيارة في",h1b:"دبي",hero_sub:"سيارات فاخرة ورياضية من أسطولنا الخاص، توصيل مجاني إلى بابك. تأمين شامل وبدون وديعة في كل إيجار.",fleet_word:"أسطولنا",fleet_h:"اختر سيارتك",f2t:"مجاني",f2s:"التوصيل في دبي",zero:"بدون وديعة",band2:"جاهزون متى شئت.",more:"شاهد جميع السيارات ({n})",prev:"السابق",next:"التالي",book:"احجز"},
+ru:{h1a:"Аренда авто в",h1b:"Дубае",hero_sub:"Люксовые и спортивные автомобили из собственного парка с бесплатной доставкой. Полная страховка и без депозита.",fleet_word:"Наш автопарк",fleet_h:"Выберите автомобиль",f2t:"Бесплатно",f2s:"Доставка по Дубаю",zero:"Без депозита",band2:"Готовы, когда вы готовы.",more:"Все {n} автомобилей",prev:"Назад",next:"Далее",book:"Бронь"},
+fr:{h1a:"Louez une voiture à",h1b:"Dubaï",hero_sub:"Voitures de luxe et de sport de notre propre flotte, livrées gratuitement chez vous. Assurance tous risques et zéro caution.",fleet_word:"Notre flotte",fleet_h:"Choisissez votre voiture",f2t:"Gratuite",f2s:"Livraison à Dubaï",zero:"Zéro caution",band2:"Prêts quand vous l'êtes.",more:"Voir les {n} voitures",prev:"Précédente",next:"Suivante",book:"Réserver"},
+de:{h1a:"Auto mieten in",h1b:"Dubai",hero_sub:"Luxus- und Sportwagen aus unserer eigenen Flotte, kostenlos zu Ihnen geliefert. Vollkasko und ohne Kaution.",fleet_word:"Unsere Flotte",fleet_h:"Wählen Sie Ihr Auto",f2t:"Kostenlos",f2s:"Lieferung in Dubai",zero:"Ohne Kaution",band2:"Bereit, wann Sie es sind.",more:"Alle {n} Autos ansehen",prev:"Zurück",next:"Weiter",book:"Buchen"}};
+const X2={en:{inc_t:"Included with every rental",fd2:"Cars in our own fleet"},ar:{inc_t:"مشمول في كل إيجار",fd2:"سيارة في أسطولنا"},ru:{inc_t:"Включено в каждую аренду",fd2:"Машин в своём парке"},fr:{inc_t:"Inclus dans chaque location",fd2:"Voitures dans notre flotte"},de:{inc_t:"Bei jeder Miete inklusive",fd2:"Autos in eigener Flotte"}};
+const X3={"en": {"drv_l": "Drive or be driven", "drv_h": "Self-drive or with a driver", "drv_p": "Take the wheel yourself, or let one of our professional chauffeurs drive you around Dubai.", "o1": "Self-drive", "o1p": "Pick any car from our fleet and drive it yourself. Delivered to your door with full insurance.", "o1b": "Book self-drive", "o2": "With a driver", "o2p": "A professional chauffeur for airport transfers, business days, events or a night out.", "o2a": "Experienced, licensed drivers", "o2c": "Airport pick-up and drop-off", "o2d": "By the hour or full day", "o2b": "Book a driver", "drvline": "Service: with a driver (chauffeur)"}, "ar": {"drv_l": "قُد بنفسك أو مع سائق", "drv_h": "قيادة ذاتية أو مع سائق", "drv_p": "قُد السيارة بنفسك، أو دع أحد سائقينا المحترفين يتجول بك في دبي.", "o1": "قيادة ذاتية", "o1p": "اختر أي سيارة من أسطولنا وقُدها بنفسك. توصيل إلى بابك مع تأمين شامل.", "o1b": "احجز قيادة ذاتية", "o2": "مع سائق", "o2p": "سائق محترف للتنقل من وإلى المطار، أيام العمل، المناسبات أو السهرات.", "o2a": "سائقون مرخّصون وذوو خبرة", "o2c": "استقبال وتوصيل المطار", "o2d": "بالساعة أو يوم كامل", "o2b": "احجز سائقًا", "drvline": "الخدمة: مع سائق"}, "ru": {"drv_l": "За рулём или с водителем", "drv_h": "Самостоятельно или с водителем", "drv_p": "Садитесь за руль сами или доверьтесь нашему профессиональному водителю в Дубае.", "o1": "Сам за рулём", "o1p": "Выберите любой автомобиль и управляйте сами. Доставка к двери и полная страховка.", "o1b": "Забронировать авто", "o2": "С водителем", "o2p": "Профессиональный водитель для трансфера из аэропорта, деловых поездок, мероприятий или вечера.", "o2a": "Опытные водители с лицензией", "o2c": "Встреча и проводы в аэропорту", "o2d": "Почасово или на весь день", "o2b": "Заказать водителя", "drvline": "Услуга: с водителем"}, "fr": {"drv_l": "Conduire ou être conduit", "drv_h": "Sans ou avec chauffeur", "drv_p": "Prenez le volant ou laissez l'un de nos chauffeurs professionnels vous conduire dans Dubaï.", "o1": "Sans chauffeur", "o1p": "Choisissez une voiture et conduisez-la vous-même. Livrée chez vous, assurance tous risques.", "o1b": "Réserver sans chauffeur", "o2": "Avec chauffeur", "o2p": "Un chauffeur professionnel pour l'aéroport, les rendez-vous d'affaires, les événements ou une soirée.", "o2a": "Chauffeurs expérimentés et licenciés", "o2c": "Accueil et dépose à l'aéroport", "o2d": "À l'heure ou à la journée", "o2b": "Réserver un chauffeur", "drvline": "Service : avec chauffeur"}, "de": {"drv_l": "Selbst fahren oder gefahren werden", "drv_h": "Selbst fahren oder mit Fahrer", "drv_p": "Setzen Sie sich selbst ans Steuer oder lassen Sie sich von unseren Chauffeuren durch Dubai fahren.", "o1": "Selbst fahren", "o1p": "Wählen Sie ein Auto aus unserer Flotte und fahren Sie selbst. Lieferung bis vor die Tür, Vollkasko.", "o1b": "Selbstfahrer buchen", "o2": "Mit Fahrer", "o2p": "Ein professioneller Chauffeur für Flughafentransfers, Geschäftstermine, Events oder den Abend.", "o2a": "Erfahrene, lizenzierte Fahrer", "o2c": "Abholung und Bringservice am Flughafen", "o2d": "Stundenweise oder ganztägig", "o2b": "Fahrer buchen", "drvline": "Service: mit Fahrer (Chauffeur)"}};
+const X4={"en": {"pr_l": "Daily rate", "pr_d": "/ day", "pr_h": "Price", "pr_u": "Unlock prices", "g_t": "See our daily prices", "g_p": "Enter your email and phone number to unlock prices for all 38 cars.", "g_e": "Email", "g_ph": "Phone number", "g_b": "Unlock prices", "g_f": "We only use these to contact you about your booking.", "g_ee": "Enter a valid email address.", "g_pe": "Enter a valid phone number, for example +971 50 123 4567."}, "ar": {"pr_l": "السعر اليومي", "pr_d": "/ يوم", "pr_h": "السعر", "pr_u": "اكشف الأسعار", "g_t": "شاهد أسعارنا اليومية", "g_p": "أدخل بريدك الإلكتروني ورقم هاتفك لكشف أسعار جميع السيارات الـ38.", "g_e": "البريد الإلكتروني", "g_ph": "رقم الهاتف", "g_b": "اكشف الأسعار", "g_f": "نستخدمها فقط للتواصل معك بخصوص حجزك.", "g_ee": "أدخل بريدًا إلكترونيًا صحيحًا.", "g_pe": "أدخل رقم هاتف صحيحًا، مثل ‎+971 50 123 4567"}, "ru": {"pr_l": "Цена в сутки", "pr_d": "/ сутки", "pr_h": "Цена", "pr_u": "Показать цены", "g_t": "Узнайте наши цены", "g_p": "Укажите email и телефон, чтобы увидеть цены на все 38 автомобилей.", "g_e": "Email", "g_ph": "Телефон", "g_b": "Показать цены", "g_f": "Мы используем их только для связи по бронированию.", "g_ee": "Введите корректный email.", "g_pe": "Введите корректный номер, например +971 50 123 4567."}, "fr": {"pr_l": "Tarif journalier", "pr_d": "/ jour", "pr_h": "Prix", "pr_u": "Voir les prix", "g_t": "Découvrez nos tarifs", "g_p": "Indiquez votre email et votre téléphone pour voir les prix des 38 voitures.", "g_e": "Email", "g_ph": "Téléphone", "g_b": "Voir les prix", "g_f": "Utilisés uniquement pour vous contacter au sujet de votre réservation.", "g_ee": "Saisissez un email valide.", "g_pe": "Saisissez un numéro valide, par ex. +971 50 123 4567."}, "de": {"pr_l": "Tagespreis", "pr_d": "/ Tag", "pr_h": "Preis", "pr_u": "Preise anzeigen", "g_t": "Unsere Tagespreise", "g_p": "Geben Sie E-Mail und Telefonnummer ein, um die Preise aller 38 Autos zu sehen.", "g_e": "E-Mail", "g_ph": "Telefonnummer", "g_b": "Preise anzeigen", "g_f": "Wir nutzen diese nur, um Sie zu Ihrer Buchung zu kontaktieren.", "g_ee": "Geben Sie eine gültige E-Mail-Adresse ein.", "g_pe": "Geben Sie eine gültige Nummer ein, z. B. +971 50 123 4567."}};
+const X5={"en": {"top_l": "Top picks", "top_h": "Most requested this week", "drag": "Drag to explore"}, "ar": {"top_l": "الأكثر طلبًا", "top_h": "الأكثر حجزًا هذا الأسبوع", "drag": "اسحب للاستكشاف"}, "ru": {"top_l": "Популярное", "top_h": "Самые востребованные", "drag": "Листайте"}, "fr": {"top_l": "Coups de cœur", "top_h": "Les plus demandées", "drag": "Faites glisser"}, "de": {"top_l": "Top-Auswahl", "top_h": "Am häufigsten angefragt", "drag": "Zum Erkunden ziehen"}};
+const X6={"en": {"loy_l": "Royalty Club", "loy_h": "Rent more, earn more", "loy_p": "Our loyalty program rewards returning guests. Every rental brings you closer to free days and VIP upgrades.", "lp1": "Earn points", "lp1s": "Collect points on every rental day.", "lp2": "Free rental days", "lp2s": "Turn your points into free days on any car.", "lp3": "VIP upgrades", "lp3s": "Priority access to new and popular cars.", "lp4": "Members-only offers", "lp4s": "Special rates sent first to Royalty Club members.", "h1a": "Rent a car in"}, "ar": {"loy_l": "نادي رويالتي", "loy_h": "استأجر أكثر، اربح أكثر", "loy_p": "برنامج الولاء يكافئ عملاءنا الدائمين. كل إيجار يقرّبك من أيام مجانية وترقيات VIP.", "lp1": "اجمع النقاط", "lp1s": "نقاط على كل يوم إيجار.", "lp2": "أيام إيجار مجانية", "lp2s": "حوّل نقاطك إلى أيام مجانية على أي سيارة.", "lp3": "ترقيات VIP", "lp3s": "أولوية على السيارات الجديدة والمطلوبة.", "lp4": "عروض للأعضاء فقط", "lp4s": "أسعار خاصة تصل أولًا لأعضاء النادي."}, "ru": {"loy_l": "Royalty Club", "loy_h": "Чем больше аренд, тем больше бонусов", "loy_p": "Программа лояльности для постоянных клиентов. Каждая аренда приближает вас к бесплатным дням и VIP-апгрейдам.", "lp1": "Копите баллы", "lp1s": "Баллы за каждый день аренды.", "lp2": "Бесплатные дни", "lp2s": "Обменивайте баллы на бесплатные дни аренды.", "lp3": "VIP-апгрейды", "lp3s": "Приоритет на новые и популярные авто.", "lp4": "Предложения для участников", "lp4s": "Специальные цены сначала для членов клуба."}, "fr": {"loy_l": "Royalty Club", "loy_h": "Louez plus, gagnez plus", "loy_p": "Notre programme de fidélité récompense nos clients réguliers. Chaque location vous rapproche de jours offerts et de surclassements VIP.", "lp1": "Cumulez des points", "lp1s": "Des points à chaque jour de location.", "lp2": "Jours offerts", "lp2s": "Échangez vos points contre des jours gratuits.", "lp3": "Surclassements VIP", "lp3s": "Accès prioritaire aux voitures les plus demandées.", "lp4": "Offres réservées", "lp4s": "Tarifs spéciaux envoyés d'abord aux membres."}, "de": {"loy_l": "Royalty Club", "loy_h": "Mehr mieten, mehr sparen", "loy_p": "Unser Treueprogramm belohnt Stammkunden. Jede Miete bringt Sie Gratistagen und VIP-Upgrades näher.", "lp1": "Punkte sammeln", "lp1s": "Punkte für jeden Miettag.", "lp2": "Gratis-Miettage", "lp2s": "Punkte gegen freie Tage auf jedes Auto tauschen.", "lp3": "VIP-Upgrades", "lp3s": "Vorrang bei neuen und beliebten Autos.", "lp4": "Exklusive Angebote", "lp4s": "Sonderpreise zuerst für Clubmitglieder."}};
+const X7={"en": {"sv_l": "Services", "sv_h": "More than car rental", "sv1": "Professional chauffeurs by the hour or day.", "sv2t": "Airport transfer", "sv2": "Pick-up and drop-off at DXB and DWC.", "sv3t": "Supercar experiences", "sv3": "Drive a dream car for a day you won't forget.", "sv4t": "Long-term & corporate", "sv4": "Weekly, monthly and company rentals.", "ig_h": "Follow the ride", "ig_p": "Behind the scenes, new arrivals and daily life at Royalty GT. Watch our latest reel on Instagram.", "ig_b": "Watch on Instagram", "ig_cap": "Everyone else is living their life… and he's still on the phone sorting the next booking.", "ct_h": "Contact", "foot": "Daily, weekly and monthly rentals. No deposit, free delivery and pick-up across Dubai."}, "ar": {"sv_l": "الخدمات", "sv_h": "أكثر من مجرد تأجير سيارات", "sv1": "سائقون محترفون بالساعة أو باليوم.", "sv2t": "التوصيل من وإلى المطار", "sv2": "استقبال وتوصيل في مطاري دبي وآل مكتوم.", "sv3t": "تجارب السيارات الخارقة", "sv3": "قُد سيارة أحلامك ليوم لا يُنسى.", "sv4t": "إيجار طويل الأمد وللشركات", "sv4": "إيجار أسبوعي وشهري وللشركات.", "ig_h": "تابع رحلتنا", "ig_p": "كواليس، وصول سيارات جديدة، ويوميات رويالتي جي تي. شاهد أحدث فيديو على إنستغرام.", "ig_b": "شاهد على إنستغرام", "ig_cap": "والباقي عايشين حياتهم! 😂", "ct_h": "تواصل معنا", "foot": "إيجار يومي وأسبوعي وشهري. بدون وديعة، توصيل واستلام مجاني داخل دبي."}, "ru": {"sv_l": "Услуги", "sv_h": "Больше, чем аренда", "sv1": "Профессиональные водители почасово или на день.", "sv2t": "Трансфер из аэропорта", "sv2": "Встреча и проводы в DXB и DWC.", "sv3t": "Суперкар на день", "sv3": "Прокатитесь на машине мечты.", "sv4t": "Долгосрочная и корпоративная аренда", "sv4": "Неделя, месяц и аренда для компаний.", "ig_h": "Следите за нами", "ig_p": "Закулисье, новые машины и будни Royalty GT. Смотрите наш последний ролик в Instagram.", "ig_b": "Смотреть в Instagram", "ig_cap": "Все живут своей жизнью… а он всё ещё на телефоне с новой бронью.", "ct_h": "Контакты", "foot": "Аренда на день, неделю и месяц. Без депозита, бесплатная доставка по Дубаю."}, "fr": {"sv_l": "Services", "sv_h": "Bien plus que la location", "sv1": "Chauffeurs professionnels à l'heure ou à la journée.", "sv2t": "Transfert aéroport", "sv2": "Accueil et dépose à DXB et DWC.", "sv3t": "Expériences supercar", "sv3": "Conduisez la voiture de vos rêves le temps d'une journée.", "sv4t": "Longue durée et entreprises", "sv4": "Location à la semaine, au mois et pour entreprises.", "ig_h": "Suivez l'aventure", "ig_p": "Coulisses, nouveautés et quotidien chez Royalty GT. Regardez notre dernier reel sur Instagram.", "ig_b": "Voir sur Instagram", "ig_cap": "Tout le monde vit sa vie… et lui est encore au téléphone pour la prochaine réservation.", "ct_h": "Contact", "foot": "Location à la journée, à la semaine et au mois. Sans caution, livraison gratuite à Dubaï."}, "de": {"sv_l": "Services", "sv_h": "Mehr als Autovermietung", "sv1": "Professionelle Chauffeure stunden- oder tageweise.", "sv2t": "Flughafentransfer", "sv2": "Abholung und Bringservice an DXB und DWC.", "sv3t": "Supersportwagen-Erlebnis", "sv3": "Fahren Sie Ihr Traumauto einen Tag lang.", "sv4t": "Langzeit & Firmen", "sv4": "Wochen-, Monats- und Firmenmiete.", "ig_h": "Folgen Sie uns", "ig_p": "Hinter den Kulissen, neue Autos und Alltag bei Royalty GT. Sehen Sie unser neuestes Reel auf Instagram.", "ig_b": "Auf Instagram ansehen", "ig_cap": "Alle anderen leben ihr Leben… und er telefoniert noch für die nächste Buchung.", "ct_h": "Kontakt", "foot": "Tages-, Wochen- und Monatsmiete. Ohne Kaution, kostenlose Lieferung in Dubai."}};
+const X8={"en": {"nav_fleet": "Fleet", "faq_l": "FAQ", "tr1": "customer reviews", "tr4": "Daily, weekly & monthly", "faq_h": "Good to know", "faq_p": "Quick answers before you book. Anything else, message us on WhatsApp.", "q1": "Do I need to pay a deposit?", "a1": "No. There is no deposit, no security deposit and no amount blocked on your card.", "q2": "Do you deliver the car?", "a2": "Yes. Delivery and collection are free anywhere in Dubai, at your home, hotel or office.", "q3": "Is insurance included?", "a3": "Yes. Every car comes with full insurance included in the rental.", "q4": "Can I pay in instalments?", "a4": "Yes. You can pay in full or split the payment with Tabby or Tamara.", "q5": "Can I rent for a week or a month?", "a5": "Yes. We offer daily, weekly and monthly rentals, plus long-term and corporate plans.", "ct_t": "We're one message away", "call": "Call us", "office": "Office", "hero_sub": "Drive luxury, live the experience. Premium SUVs and sports cars from our own fleet, delivered free to your door with zero deposit."}, "ar": {"nav_fleet": "الأسطول", "faq_l": "الأسئلة الشائعة", "tr1": "تقييمات العملاء", "tr4": "يومي، أسبوعي وشهري", "faq_h": "معلومات مهمة", "faq_p": "إجابات سريعة قبل الحجز. لأي استفسار آخر راسلنا على واتساب.", "q1": "هل أحتاج لدفع وديعة؟", "a1": "لا. بدون وديعة وبدون تأمين وبدون حجز أي مبلغ على بطاقتك.", "q2": "هل توصلون السيارة؟", "a2": "نعم. التوصيل والاستلام مجانًا في أي مكان داخل دبي، للمنزل أو الفندق أو المكتب.", "q3": "هل التأمين مشمول؟", "a3": "نعم. جميع السيارات مشمولة بتأمين شامل ضمن الإيجار.", "q4": "هل يمكنني الدفع بالتقسيط؟", "a4": "نعم. ادفع كاملًا أو قسّط مع تابي أو تمارا.", "q5": "هل يمكنني الاستئجار لأسبوع أو شهر؟", "a5": "نعم. نوفر إيجارًا يوميًا وأسبوعيًا وشهريًا، بالإضافة إلى خطط طويلة الأمد وللشركات.", "ct_t": "نحن على بُعد رسالة", "call": "اتصل بنا", "office": "المكتب", "hero_sub": "قُد الفخامة وعِش التجربة. سيارات دفع رباعي ورياضية فاخرة من أسطولنا الخاص، توصيل مجاني بدون وديعة."}, "ru": {"nav_fleet": "Автопарк", "faq_l": "Вопросы", "tr1": "отзывы клиентов", "tr4": "Сутки, неделя, месяц", "faq_h": "Полезно знать", "faq_p": "Короткие ответы перед бронированием. Остальное — в WhatsApp.", "q1": "Нужен ли депозит?", "a1": "Нет. Без депозита, без залога и без блокировки суммы на карте.", "q2": "Вы доставляете автомобиль?", "a2": "Да. Доставка и возврат бесплатно по всему Дубаю: дом, отель или офис.", "q3": "Страховка включена?", "a3": "Да. Полная страховка включена в аренду каждого автомобиля.", "q4": "Можно оплатить в рассрочку?", "a4": "Да. Оплатите полностью или в рассрочку через Tabby или Tamara.", "q5": "Можно арендовать на неделю или месяц?", "a5": "Да. Аренда на сутки, неделю и месяц, а также долгосрочные и корпоративные планы.", "ct_t": "Мы на связи", "call": "Позвонить", "office": "Офис", "hero_sub": "Роскошь за рулём. Премиальные внедорожники и спорткары из собственного парка с бесплатной доставкой и без депозита."}, "fr": {"nav_fleet": "Flotte", "faq_l": "FAQ", "tr1": "avis clients", "tr4": "Jour, semaine & mois", "faq_h": "Bon à savoir", "faq_p": "Réponses rapides avant de réserver. Pour le reste, écrivez-nous sur WhatsApp.", "q1": "Faut-il verser une caution ?", "a1": "Non. Aucune caution, aucun dépôt de garantie, aucun montant bloqué sur votre carte.", "q2": "Livrez-vous la voiture ?", "a2": "Oui. Livraison et reprise gratuites partout à Dubaï : domicile, hôtel ou bureau.", "q3": "L'assurance est-elle incluse ?", "a3": "Oui. Chaque voiture est assurée tous risques, inclus dans la location.", "q4": "Puis-je payer en plusieurs fois ?", "a4": "Oui. Payez en une fois ou en plusieurs avec Tabby ou Tamara.", "q5": "Puis-je louer à la semaine ou au mois ?", "a5": "Oui. Location à la journée, à la semaine et au mois, ainsi que longue durée et entreprises.", "ct_t": "À un message de vous", "call": "Appelez-nous", "office": "Bureau", "hero_sub": "Conduisez le luxe, vivez l'expérience. SUV premium et sportives de notre flotte, livrés gratuitement, sans caution."}, "de": {"nav_fleet": "Flotte", "faq_l": "FAQ", "tr1": "Kundenbewertungen", "tr4": "Tag, Woche & Monat", "faq_h": "Gut zu wissen", "faq_p": "Kurze Antworten vor der Buchung. Alles andere per WhatsApp.", "q1": "Muss ich eine Kaution zahlen?", "a1": "Nein. Keine Kaution, keine Sicherheitsleistung und keine Kartensperre.", "q2": "Liefern Sie das Auto?", "a2": "Ja. Lieferung und Abholung sind überall in Dubai kostenlos: Zuhause, Hotel oder Büro.", "q3": "Ist eine Versicherung inklusive?", "a3": "Ja. Jedes Auto ist vollkaskoversichert, im Mietpreis enthalten.", "q4": "Kann ich in Raten zahlen?", "a4": "Ja. Zahlen Sie komplett oder in Raten mit Tabby oder Tamara.", "q5": "Kann ich für eine Woche oder einen Monat mieten?", "a5": "Ja. Tages-, Wochen- und Monatsmiete sowie Langzeit- und Firmenpläne.", "ct_t": "Nur eine Nachricht entfernt", "call": "Anrufen", "office": "Büro", "hero_sub": "Luxus fahren, Erlebnis leben. Premium-SUVs und Sportwagen aus eigener Flotte, kostenlos geliefert, ohne Kaution."}};
+for(const l in X)Object.assign(T[l],L2[l],X[l],X2[l],X3[l],X4[l],X5[l],X6[l],X7[l],X8[l]);
+const LANGS=["en","ar","ru","fr","de"],LN={en:"EN",ar:"عربي",ru:"RU",fr:"FR",de:"DE"};
+const D=[["G Brabus Gray","SUV","boxy",4.1,800,5,"bespoke icon"],["G Brabus White","SUV","boxy",4.1,800,5,"bespoke icon"],["Mercedes-AMG G63","SUV","boxy",4.5,585,5,"icon v8"],["Range Rover Vogue V8","Luxury","suv",4.6,523,5,"chauffeur v8"],["BMW M4 Convertible","Sports","conv",3.7,510,4,"performance open"],["Corvette C8","Sports","super",2.9,495,2,"super open"],["Cadillac Escalade Matte 2026","SUV","suv",5.9,420,7,"new seven"],["Range Rover Sport","SUV","suv",5.8,395,5,"offroad design"],["Mercedes S 580 L","Luxury","sedan",4.4,496,5,"chauffeur v8"],["BMW 740","Luxury","sedan",5.4,375,5,"chauffeur"],["Mercedes-AMG GLE 53 Coupe","SUV","suv",4.7,429,5,"amg performance"],["Land Rover Defender","SUV","boxy",6.1,395,5,"offroad icon"],["Audi RS3 2026","Sports","sedan",3.8,400,5,"performance new"],["Cadillac Escalade","SUV","suv",6.1,420,7,"seven"],["Nissan Patrol 2026","SUV","suv",6.5,425,7,"new offroad"],["Mercedes-AMG CLA 45","Sports","coupe",4.1,421,5,"amg"],["BMW M440i Gran Coupé 2026","Sports","coupe",4.5,374,5,"performance new"],["BMW X4 M40i 2026","SUV","suv",4.9,382,5,"performance new"],["Mercedes GLC 300 Coupe 2026","SUV","suv",6.2,258,5,"new design"],["GMC Yukon 2026","SUV","suv",7.0,420,8,"seven new"],["BMW 430i Convertible 2026","Convertible","conv",6.2,245,4,"open new"],["BMW 5 Series 2026","Luxury","sedan",6.2,255,5,"new chauffeur"],["Range Rover Velar","SUV","suv",6.7,247,5,"design"],["BMW 430 Convertible","Convertible","conv",6.2,245,4,"open"],["Chevrolet Tahoe","SUV","suv",7.0,355,8,"seven"],["Ford Mustang Convertible 2025","Convertible","conv",5.6,315,4,"open muscle"],["Mercedes C-Class","Luxury","sedan",7.3,204,5,"value"],["Mercedes CLA 250 2026","Luxury","coupe",6.3,221,5,"new design"],["Mercedes C-Class (Black)","Luxury","sedan",7.3,204,5,"value"],["Mercedes C 300 Convertible","Convertible","conv",6.4,258,4,"open"],["Nissan Patrol","SUV","suv",6.6,400,7,"offroad value"],["BMW 530","Luxury","sedan",6.2,252,5,"value"],["Chevrolet Camaro Convertible","Convertible","conv",5.5,275,4,"open muscle"],["Jetour T2 2026","SUV","boxy",8.5,245,5,"offroad new"],["Mercedes A-Class","Economy","sedan",8.2,163,5,"value"],["Audi A3","Economy","sedan",8.4,150,5,"value"],["Chevrolet Captiva 7 Seat 2026","Economy","suv",11.5,147,7,"seven value"],["Mini Cooper S Convertible","Convertible","conv",7.0,178,4,"open fun"]];
+
+const cars=D.map((r,i)=>({n:r[0],c:r[1],t:r[3],hp:r[4],s:r[5],tags:r[6].split(" "),img:`img/c${i+1}.jpg`,i,sp:SP[i]}));
+const $=id=>document.getElementById(id);
+let lang="en",cat="All",cur=0,lastFocus=null,showAll=false,fi=0,dm=0;const FIRST=9,FEAT=[5,2,8,6,4];
+const t=k=>T[lang][k]??T.en[k];
+const wa=(car,drv)=>`https://wa.me/${WA}?text=${encodeURIComponent(t("msg").replace("{car}",car||"")+(drv?"\n"+t("drvline"):""))}`;
+const tag=g=>TAG[g][LANGS.indexOf(lang)];
+function count(el,to,dec=0,d=1100){const s=performance.now();(function f(n){const p=Math.min(1,(n-s)/d),e=1-Math.pow(1-p,3);el.textContent=(to*e).toFixed(dec);if(p<1)requestAnimationFrame(f)})(s)}
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target;el.classList.add("in");el.querySelectorAll("[data-to]").forEach(b=>count(b,+b.dataset.to,+(b.dataset.dec||0)));io.unobserve(el)}),{threshold:.12});
+const PR=[1500, 1500, 1200, 1000, 900, 850, 900, 850, 800, 800, 750, 700, 700, 700, 600, 550, 550, 550, 550, 550, 500, 500, 450, 450, 450, 400, 400, 400, 400, 400, 350, 350, 350, 350, 350, 300, 200, 300];const LEAD_URL="https://formsubmit.co/ajax/mahmoud1594@gmail.com";// TODO: CRM / n8n webhook to receive leads
+let unlocked=false;try{unlocked=!!localStorage.getItem("rgt-lead")}catch(e){}
+const NP=i=>Math.round(PR[i]*.85/5)*5;function priceHTML(c){return unlocked?`<div class="price"><span>${t("pr_l")}</span><span><s class="pold">${PR[c.i].toLocaleString()}</s> <b>${NP(c.i).toLocaleString()} AED</b> <small>${t("pr_d")}</small> <em class="poff">-15%</em></span></div>`:`<div class="price locked" data-gate role="button" tabindex="0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>${t("pr_h")}</span><span class="ul">${t("pr_u")}</span></div>`}
+window.sendLead=sendLead;function sendLead(d){if(!LEAD_URL)return;d._template="table";d._captcha="false";fetch(LEAD_URL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)}).catch(()=>{})}
+function openGate(){$("gate").classList.add("open");$("gE").focus()}
+function closeGate(){$("gate").classList.remove("open")}
+$("gClose").onclick=closeGate;
+$("gForm").addEventListener("submit",e=>{e.preventDefault();const em=$("gE").value.trim(),ph=$("gP").value.replace(/[\s-]/g,"");let ok=true;
+ $("gEe").textContent=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)?"":(ok=false,t("g_ee"));
+ $("gPe").textContent=/^\+?\d{8,15}$/.test(ph)?"":(ok=false,t("g_pe"));
+ if(!ok)return;const lead={email:em,phone:ph,lang,at:new Date().toISOString()};
+ try{localStorage.setItem("rgt-lead",JSON.stringify(lead))}catch(e){}
+ sendLead(Object.assign({_subject:"Royalty GT: new registered user",type:"Price unlock"},lead));
+ unlocked=true;closeGate();grid();if($("modal").classList.contains("open"))open(cur)});
+["gE","gP"].forEach(id=>$(id).addEventListener("input",()=>$(id+"e").textContent=""));
+function grid(){
+ $("filters").innerHTML=["All","SUV","Sports","Luxury","Convertible","Economy"].map(c=>`<button data-c="${c}" aria-pressed="${c==cat}" class="${c==cat?"on":""}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[c]}</svg>${c=="All"?t("all"):t(c)}</button>`).join("");
+ const full=cat=="All"?cars:cars.filter(c=>c.c==cat);const list=(showAll||cat!="All")?full:full.slice(0,FIRST);
+ $("moreWrap").style.display=(cat=="All"&&!showAll)?"flex":"none";$("more").textContent=t("more").replace("{n}",cars.length);
+ $("grid").innerHTML=list.map((c,j)=>`<article class="card reveal" style="--i:${j%3}" data-open="${c.i}" role="button" tabindex="0" aria-label="${c.n}">
+  <div class="ph"><img loading="lazy" src="${c.img}" alt="${c.n}"></div>
+  <div class="ca" style="order:3"><span class="btn btn-d btn-sm" style="width:100%">${t("details")} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  <div class="bd"><div><span class="cat">${t(c.c)}</span><h3>${c.n}</h3></div>
+   <div class="cs"><div><b><span data-to="${c.t}" data-dec="1">0</span><small> s</small></b>0–100</div><div><b data-to="${c.hp}">0</b>${t("hp")}</div><div><b data-to="${c.s}">0</b>${t("s3")}</div></div>
+   ${priceHTML(c)}
+</div></article>`).join("");
+ document.querySelectorAll(".reveal:not(.in)").forEach(el=>io.observe(el))}
+function feat(k){fi=k;const F=$("feat");F.classList.remove("swap");void F.offsetWidth;F.classList.add("swap");const c=cars[FEAT[k]];$("fimg").src=c.img;$("fimg").alt=c.n;$("fname").textContent=c.n;$("fsub").textContent=`0–100 ${c.t} s · ${c.hp} ${t("hp")}`;$("feat").dataset.open=c.i;$("feat").setAttribute("aria-label",c.n);
+ $("dots").innerHTML=FEAT.map((_,j)=>`<button data-f="${j}" class="${j==k?"on":""}" aria-label="${cars[FEAT[j]].n}"></button>`).join("")}
+function open(k){if(!$("modal").classList.contains("open"))lastFocus=document.activeElement;cur=k;const c=cars[k],p=c.sp;$("modal").classList.add("open");document.body.style.overflow="hidden";
+ $("mImg").src=c.img;buildGal(k);$("mImg").alt=c.n;$("mName").textContent=c.n;$("mCat").textContent=t(c.c);$("mBook").href=wa(c.n,dm);
+ const rows=[[t("engine"),p[0]],[t("s2"),c.hp+" "+t("hp")],[t("torque"),p[1]+" Nm"],["0–100 km/h",c.t+" s"],[t("top"),p[2]+" km/h"],[t("trans"),p[3]=="CVT"?"CVT":p[3].replace(/(\d+)(AT|DCT)/,(m,a,b)=>a+"-speed "+(b=="DCT"?"DCT":t("auto")))],[t("drive"),p[4]],[t("s3"),c.s],[t("doors"),p[5]],[t("bags"),p[6]]];
+ $("mSpec").innerHTML=rows.map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join("");
+ $("mPrice").innerHTML=priceHTML(c);$("mTags").innerHTML=c.tags.map(g=>`<span class="tag">${tag(g)}</span>`).join("");
+ count($("n1"),c.t,1);count($("n2"),c.hp);count($("n4"),p[2]);$("mClose").focus()}
+function close(){$("modal").classList.remove("open");document.body.style.overflow="";if(lastFocus)lastFocus.focus()}
+document.addEventListener("click",e=>{if(e.target.closest("[data-stop]"))return;if(e.target.closest("[data-gate]")){e.stopPropagation();return openGate()}if(e.target.id=="gate")return closeGate();const o=e.target.closest("[data-open]");if(o)return open(+o.dataset.open);const f=e.target.closest("[data-c]");if(f){cat=f.dataset.c;grid()}if(e.target.closest("#more")){showAll=true;grid()}const dt=e.target.closest("[data-dm]");if(dt){dm=+dt.dataset.dm;document.querySelectorAll("[data-dm]").forEach(b=>{b.classList.toggle("on",b===dt);b.setAttribute("aria-pressed",b===dt)});$("mBook").href=wa(cars[cur].n,dm);return}const d=e.target.closest("[data-f]");if(d)feat(+d.dataset.f);const l=e.target.closest("[data-l]");if(l)setLang(l.dataset.l);if(e.target.id=="modal")close()});
+$("mClose").onclick=close;$("mNext").onclick=()=>open((cur+1)%cars.length);$("mPrev").onclick=()=>open((cur-1+cars.length)%cars.length);
+addEventListener("keydown",e=>{if($("gate").classList.contains("open")){if(e.key=="Escape")closeGate();return}const pg=e.target.closest&&e.target.closest("[data-gate]");if(pg&&(e.key=="Enter"||e.key==" ")){e.preventDefault();return openGate()}const cd=e.target.closest&&e.target.closest(".card");if(cd&&(e.key=="Enter"||e.key==" ")){e.preventDefault();return open(+cd.dataset.open)}if(!$("modal").classList.contains("open"))return;if(e.key=="Escape")close();const r=lang=="ar"?-1:1;if(e.key=="ArrowRight")$(r>0?"mNext":"mPrev").click();if(e.key=="ArrowLeft")$(r>0?"mPrev":"mNext").click()});
+function splitH1(){const h=$("h1");let k=0;h.querySelectorAll("[data-t]").forEach(sp=>{sp.innerHTML=sp.textContent.split(" ").map(w=>`<span class="w" style="animation-delay:${.35+(k++)*.12}s">${w}</span>`).join(" ")})}
+function marq(){const B=["Mercedes-Benz","Brabus","BMW","Cadillac","Range Rover","Land Rover","Nissan","GMC","Chevrolet","Audi","Ford","MINI","Jetour","Corvette"];const m=B.map(b=>`<span><b>♛</b> ${b}</span>`).join("");$("marq").innerHTML=m+m}
+(function(){const d=$("dust");if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;for(let i=0;i<26;i++){const e=document.createElement("i");e.style.left=Math.random()*100+"%";e.style.animationDuration=8+Math.random()*10+"s";e.style.animationDelay=Math.random()*10+"s";const s=1+Math.random()*2.5;e.style.width=e.style.height=s+"px";d.appendChild(e)}})();
+(function(){const st=$("streaks");if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;for(let i=0;i<14;i++){const e=document.createElement("i");e.className=i%3?"g":"r";e.style.top=(20+Math.random()*78)+"%";e.style.width=(18+Math.random()*30)+"%";e.style.animationDuration=(1.4+Math.random()*2.2)+"s";e.style.animationDelay=(Math.random()*4)+"s";st.appendChild(e)}})();
+const ICO={All:'<path d="M4 6h16M4 12h16M4 18h16"/>',SUV:'<path d="M3 16v-4l2-5h11l3 5h2v4"/><path d="M3 16h18"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/><path d="M6 12h13"/>',Sports:'<path d="M2 16c0-2 2-3 5-4l3-2c2-1 5-1 7 0l3 2c1 .5 2 1.5 2 3v1H2z"/><circle cx="7" cy="16.5" r="1.8"/><circle cx="17" cy="16.5" r="1.8"/>',Luxury:'<path d="M4 18 3 8l5 4 4-7 4 7 5-4-1 10z"/>',Convertible:'<path d="M2 16v-2c0-1 1-2 3-2h3l2-3h1l-1 3h9c1.5 0 3 1 3 2.5V16"/><circle cx="7" cy="16.5" r="1.8"/><circle cx="17" cy="16.5" r="1.8"/>',Economy:'<path d="M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z"/><path d="M12 11v6"/>'};
+function rail(){const R=$("rail"),pick=[5,2,0,8,6,4,12,3,10,15];R.innerHTML=pick.map((k,j)=>{const c=cars[k];return `<button class="rcard" data-open="${k}" aria-label="${c.n}"><span class="num">${String(j+1).padStart(2,"0")}</span><img src="${c.img}" alt="${c.n}" draggable="false"><div class="rc"><b>${c.n}</b><span>0–100 ${c.t} s · ${c.hp} ${t("hp")}</span></div></button>`}).join("")}
+(function(){const R=$("rail");let down=false,sx=0,sl=0,moved=0,v=0,lx=0,lt=0,raf;
+ R.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse")return;down=true;moved=0;sx=e.clientX;sl=R.scrollLeft;lx=e.clientX;lt=performance.now();cancelAnimationFrame(raf)});
+ addEventListener("pointermove",e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4){R.classList.add("drag");moved=1}R.scrollLeft=sl-dx;const n=performance.now();v=(e.clientX-lx)/Math.max(1,n-lt);lx=e.clientX;lt=n});
+ addEventListener("pointerup",()=>{if(!down)return;down=false;let vel=-v*16;(function glide(){vel*=.94;R.scrollLeft+=vel;if(Math.abs(vel)>.5)raf=requestAnimationFrame(glide);else R.classList.remove("drag")})()});
+ R.addEventListener("click",e=>{if(moved){e.stopPropagation();e.preventDefault();moved=0}},true)})();
+if(matchMedia("(hover:hover) and (pointer:fine)").matches&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+ document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card");document.querySelectorAll(".card.tilt").forEach(x=>{if(x!==c){x.classList.remove("tilt");x.style.transform=""}});if(!c)return;const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;c.classList.add("tilt");c.style.transform=`perspective(900px) rotateY(${px*6}deg) rotateX(${-py*6}deg) translateY(-4px)`})}
+addEventListener("scroll",()=>$("hdr").classList.toggle("solid",scrollY>40),{passive:true});
+function setLang(l){lang=l;document.documentElement.lang=l;document.documentElement.dir=l=="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
+ document.querySelectorAll("[data-wa]").forEach(a=>a.href=wa(""));document.querySelectorAll("[data-wad]").forEach(a=>a.href=wa("",1));
+ $("lang").innerHTML=LANGS.map(x=>`<button data-l="${x}" aria-pressed="${x==l}" class="${x==l?"on":""}">${LN[x]}</button>`).join("");
+ try{localStorage.setItem("rgt-lang",l)}catch(e){}splitH1();marq();rail();grid();feat(fi);if($("modal").classList.contains("open"))open(cur)}
+setInterval(()=>{if(!document.hidden&&!$("modal").classList.contains("open"))feat((fi+1)%FEAT.length)},5000);
+let saved="en";try{saved=localStorage.getItem("rgt-lang")||(navigator.language||"en").slice(0,2)}catch(e){}
+setLang(LANGS.includes(saved)?saved:"en");
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+(function(){const BR=[["Mercedes",/Mercedes|G Brabus/],["BMW",/BMW/],["Range Rover",/Range Rover|Defender/],["Cadillac",/Cadillac/],["Chevrolet",/Chevrolet|Corvette/],["Nissan",/Nissan/],["Audi",/Audi/],["GMC",/GMC/],["Ford",/Ford/],["Mini",/Mini/],["Jetour",/Jetour/]];
+const g=document.getElementById('bsg');if(!g)return;
+BR.forEach(([n,re])=>{const c=D.filter(d=>re.test(d[0])).length;if(!c)return;const b=document.createElement('button');b.className='bs';b.innerHTML='<img class="blogo" alt="" src="img/brands/'+n.toLowerCase().replace(/ /g,'-')+(['mercedes','range-rover','gmc','jetour'].includes(n.toLowerCase().replace(/ /g,'-'))?'.png':'.svg')+'" onerror="this.remove()"><b>'+n+'</b><span>'+c+(c>1?' cars':' car')+'</span>';
+b.onclick=()=>{document.querySelectorAll('#grid .card,.grid .card').forEach((el,i)=>{});window.__brand=re;const all=document.getElementById('more');if(all&&all.offsetParent)all.click();
+setTimeout(()=>document.querySelectorAll('#fleet .card').forEach(el=>{el.style.display=re.test(el.getAttribute('aria-label')||'')?'':'none'}),60);
+document.getElementById('fleet').scrollIntoView({behavior:'smooth'})};g.appendChild(b)})})();
+document.addEventListener('click',e=>{if(e.target.closest('#filters button')){document.querySelectorAll('.card').forEach(el=>el.style.display='');const w=document.getElementById('bfil');w&&[...w.children].forEach((b,j)=>b.classList.toggle('on',j==0))}},true);
+
+(function(){const BR=[["All brands",null],["Mercedes",/Mercedes|G Brabus/],["BMW",/BMW/],["Range Rover",/Range Rover|Defender/],["Cadillac",/Cadillac/],["Chevrolet",/Chevrolet|Corvette/],["Nissan",/Nissan/],["Audi",/Audi/],["GMC",/GMC/],["Ford",/Ford/],["Mini",/Mini/],["Jetour",/Jetour/]];
+const f=document.getElementById('filters');if(!f)return;const w=document.createElement('div');w.className='bfil';w.id='bfil';w.setAttribute('aria-label','Brands');f.after(w);
+function apply(re){const m=document.getElementById('more');if(re&&m&&m.offsetParent)m.click();setTimeout(()=>document.querySelectorAll('#fleet .card').forEach(el=>{el.style.display=!re||re.test(el.getAttribute('aria-label')||'')?'':'none'}),60)}
+window.setBrand=function(i){[...w.children].forEach((b,j)=>b.classList.toggle('on',j==i));apply(BR[i][1])};
+BR.forEach(([n,re],i)=>{if(re&&!D.some(d=>re.test(d[0])))return;const b=document.createElement('button');b.innerHTML=(re?'<img class="blogo" alt="" src="img/brands/'+n.toLowerCase().replace(/ /g,'-')+(['mercedes','range-rover','gmc','jetour'].includes(n.toLowerCase().replace(/ /g,'-'))?'.png':'.svg')+'" onerror="this.remove()">':'')+'<span>'+n+'</span>';if(!re)b.className='on';b.onclick=()=>setBrand([...w.children].indexOf(b));w.appendChild(b)});
+document.querySelectorAll('.bs').forEach(t=>t.addEventListener('click',()=>{const n=t.querySelector('b').textContent;const k=[...w.children].findIndex(b=>b.textContent.trim()==n);if(k>0)setBrand(k)}));
+})();
+
+(function(){const NY={en:{k:"Happy New Year 2027",h:"New Year sale",p:"15% off every car until 15 December. Book on WhatsApp.",b:"Claim 15% on WhatsApp",end:"This offer has ended. Message us for today's best rate.",bend:"Book on WhatsApp",line:"🎉 New Year offer: please apply my 15% discount (valid till 15 Dec).",gen:"Hello Royalty GT, I'd like to book a car."},
+ar:{k:"سنة جديدة سعيدة 2027",h:"تخفيضات رأس السنة",p:"خصم 15% على جميع السيارات حتى 15 ديسمبر. احجز عبر واتساب.",b:"احصل على خصم 15% عبر واتساب",end:"انتهى العرض. راسلنا لأفضل سعر اليوم.",bend:"احجز عبر واتساب",line:"🎉 عرض رأس السنة: أرجو تطبيق خصم 15% (ساري حتى 15 ديسمبر).",gen:"مرحبًا رويالتي جي تي، أود حجز سيارة."},
+ru:{k:"С Новым 2027 годом",h:"Новогодняя распродажа",p:"Скидка 15% на все автомобили до 15 декабря. Бронируйте в WhatsApp.",b:"Получить 15% в WhatsApp",end:"Акция завершена. Напишите нам — подберём лучшую цену.",bend:"Забронировать в WhatsApp",line:"🎉 Новогодняя акция: прошу применить скидку 15% (до 15 декабря).",gen:"Здравствуйте, Royalty GT! Хочу забронировать автомобиль."},
+fr:{k:"Bonne année 2027",h:"Soldes du Nouvel An",p:"−15 % sur toutes les voitures jusqu'au 15 décembre. Réservez sur WhatsApp.",b:"Profiter de −15 % sur WhatsApp",end:"L'offre est terminée. Écrivez-nous pour le meilleur tarif du jour.",bend:"Réserver sur WhatsApp",line:"🎉 Offre du Nouvel An : merci d'appliquer ma remise de 15 % (valable jusqu'au 15 déc.).",gen:"Bonjour Royalty GT, je souhaite réserver une voiture."},
+de:{k:"Frohes neues Jahr 2027",h:"Neujahrs-Sale",p:"15 % Rabatt auf alle Autos bis 15. Dezember. Per WhatsApp buchen.",b:"15 % per WhatsApp sichern",end:"Das Angebot ist abgelaufen. Schreiben Sie uns für den besten Tagespreis.",bend:"Per WhatsApp buchen",line:"🎉 Neujahrsangebot: Bitte 15 % Rabatt anwenden (gültig bis 15. Dez.).",gen:"Hallo Royalty GT, ich möchte ein Auto buchen."}};
+const END=Date.UTC(2026,11,15,20,0,0),st=0,DUR=0;
+const live=()=>Date.now()<END,L=()=>NY[lang]||NY.en,sec=document.getElementById('ny');if(!sec)return;
+function txt(){const d=L();sec.querySelectorAll('[data-ny]').forEach(e=>{const k=e.dataset.ny;e.textContent=!live()&&k=="p"?d.end:!live()&&k=="b"?d.bend:d[k]});const b=document.getElementById('nyb');b.href="https://wa.me/"+WA+"?text="+encodeURIComponent(d.gen)}
+function tick(){const r=Math.max(0,END-Date.now()),p=n=>String(n).padStart(2,'0');document.getElementById('nyd').textContent=p(Math.floor(r/864e5));document.getElementById('nyh').textContent=p(Math.floor(r%864e5/36e5));document.getElementById('nym').textContent=p(Math.floor(r%36e5/6e4));document.getElementById('nys').textContent=p(Math.floor(r%6e4/1e3));if(!r){sec.classList.add('done');txt();return}setTimeout(tick,1000)}
+txt();tick();const sl=window.setLang;if(sl)window.setLang=function(l){sl(l);txt()};
+document.querySelectorAll('#lang button').forEach(b=>b.addEventListener('click',()=>setTimeout(txt,0)));
+/* add or remove the promo line on every WhatsApp link at the moment it is tapped */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me/"]');if(!a)return;const u=new URL(a.href);let m=u.searchParams.get('text')||'';
+Object.values(NY).forEach(d=>{m=m.replace("\n\n"+d.line,"").replace(d.line,"")});if(live()){m=(m?m+"\n\n":"")+L().line;let ld={};try{ld=JSON.parse(localStorage.getItem("rgt-lead")||"{}")}catch(x){}window.sendLead&&sendLead({_subject:"Royalty GT: 15% New Year offer claimed",type:"New Year offer claim (15% till 15 Dec)",message:m,email:ld.email||"not registered",phone:ld.phone||"not registered",lang,at:new Date().toISOString()})}a.href=u.origin+u.pathname+'?text='+encodeURIComponent(m)},true);
+/* fireworks */
+const c=document.getElementById('nyfx'),x=c.getContext('2d');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;let P=[],W,H,vis=true;
+function rs(){W=c.width=sec.clientWidth;H=c.height=sec.clientHeight}rs();addEventListener('resize',rs);
+new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(sec);
+function burst(){const bx=W*(.15+Math.random()*.7),by=H*(.15+Math.random()*.35),col=['#ffbe00','#ffd54d','#ffffff','#ff9d00'][Math.random()*4|0];for(let i=0;i<34;i++){const a=i/34*6.283,s=1.2+Math.random()*2.2;P.push({x:bx,y:by,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,c:col})}}
+let lb=0;(function f(n){requestAnimationFrame(f);if(!vis)return;if(n-lb>900){burst();lb=n}x.clearRect(0,0,W,H);P=P.filter(p=>p.l>0);for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=.03;p.vx*=.985;p.l-=.012;x.globalAlpha=p.l;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,1.8,0,6.283);x.fill()}x.globalAlpha=1})(0);
+})();
+
+const GAL=[["img/studio/c1.jpg","img/g/c1-1.jpg","img/g/c1-2.jpg","img/g/c1-3.jpg","img/g/c1-4.jpg","img/g/c1-5.jpg","img/g/c1-6.jpg","img/g/c1-7.jpg","img/g/c1-8.jpg"],["img/studio/c2.jpg","img/g/c2-1.jpg","img/g/c2-2.jpg","img/g/c2-3.jpg","img/g/c2-4.jpg","img/g/c2-5.jpg","img/g/c2-6.jpg","img/g/c2-7.jpg","img/g/c2-8.jpg","img/g/c2-9.jpg"],["img/studio/c3.jpg","img/g/c3-1.jpg","img/g/c3-2.jpg","img/g/c3-3.jpg","img/g/c3-4.jpg","img/g/c3-5.jpg","img/g/c3-6.jpg","img/g/c3-7.jpg","img/g/c3-8.jpg","img/g/c3-9.jpg","img/g/c3-10.jpg","img/g/c3-11.jpg","img/g/c3-12.jpg","img/g/c3-13.jpg","img/g/c3-14.jpg","img/g/c3-15.jpg","img/g/c3-16.jpg","img/g/c3-17.jpg"],["img/g/c4-1.jpg","img/g/c4-2.jpg","img/g/c4-3.jpg","img/g/c4-4.jpg","img/g/c4-5.jpg","img/g/c4-6.jpg","img/g/c4-7.jpg","img/g/c4-8.jpg","img/g/c4-9.jpg","img/g/c4-10.jpg","img/g/c4-11.jpg","img/g/c4-12.jpg","img/g/c4-13.jpg","img/g/c4-14.jpg","img/g/c4-15.jpg","img/g/c4-16.jpg","img/g/c4-17.jpg"],["img/g/c5-1.jpg","img/g/c5-2.jpg","img/g/c5-3.jpg","img/g/c5-4.jpg","img/g/c5-5.jpg","img/g/c5-6.jpg","img/g/c5-7.jpg","img/g/c5-8.jpg","img/g/c5-9.jpg","img/g/c5-10.jpg","img/g/c5-11.jpg","img/g/c5-12.jpg","img/g/c5-13.jpg","img/g/c5-14.jpg","img/g/c5-15.jpg","img/g/c5-16.jpg","img/g/c5-17.jpg"],["img/g/c6-1.jpg","img/g/c6-2.jpg","img/g/c6-3.jpg","img/g/c6-4.jpg","img/g/c6-5.jpg","img/g/c6-6.jpg","img/g/c6-7.jpg","img/g/c6-8.jpg","img/g/c6-9.jpg","img/g/c6-10.jpg","img/g/c6-11.jpg","img/g/c6-12.jpg","img/g/c6-13.jpg","img/g/c6-14.jpg","img/g/c6-15.jpg","img/g/c6-16.jpg","img/g/c6-17.jpg"],["img/g/c7-1.jpg"],["img/studio/c8.jpg","img/g/c8-1.jpg","img/g/c8-2.jpg","img/g/c8-3.jpg","img/g/c8-4.jpg","img/g/c8-5.jpg","img/g/c8-6.jpg","img/g/c8-7.jpg","img/g/c8-8.jpg","img/g/c8-9.jpg","img/g/c8-10.jpg","img/g/c8-11.jpg","img/g/c8-12.jpg","img/g/c8-13.jpg","img/g/c8-14.jpg","img/g/c8-15.jpg","img/g/c8-16.jpg","img/g/c8-17.jpg"],["img/g/c9-1.jpg"],["img/g/c10-1.jpg","img/g/c10-2.jpg","img/g/c10-3.jpg","img/g/c10-4.jpg","img/g/c10-5.jpg","img/g/c10-6.jpg","img/g/c10-7.jpg","img/g/c10-8.jpg","img/g/c10-9.jpg","img/g/c10-10.jpg","img/g/c10-11.jpg","img/g/c10-12.jpg","img/g/c10-13.jpg","img/g/c10-14.jpg","img/g/c10-15.jpg","img/g/c10-16.jpg","img/g/c10-17.jpg"],["img/g/c11-1.jpg","img/g/c11-2.jpg","img/g/c11-3.jpg","img/g/c11-4.jpg","img/g/c11-5.jpg","img/g/c11-6.jpg","img/g/c11-7.jpg","img/g/c11-8.jpg","img/g/c11-9.jpg","img/g/c11-10.jpg","img/g/c11-11.jpg","img/g/c11-12.jpg","img/g/c11-13.jpg","img/g/c11-14.jpg","img/g/c11-15.jpg","img/g/c11-16.jpg","img/g/c11-17.jpg"],["img/g/c12-1.jpg","img/g/c12-2.jpg","img/g/c12-3.jpg","img/g/c12-4.jpg","img/g/c12-5.jpg","img/g/c12-6.jpg","img/g/c12-7.jpg","img/g/c12-8.jpg","img/g/c12-9.jpg","img/g/c12-10.jpg","img/g/c12-11.jpg","img/g/c12-12.jpg","img/g/c12-13.jpg","img/g/c12-14.jpg","img/g/c12-15.jpg","img/g/c12-16.jpg","img/g/c12-17.jpg"],["img/g/c13-1.jpg","img/g/c13-2.jpg","img/g/c13-3.jpg","img/g/c13-4.jpg","img/g/c13-5.jpg","img/g/c13-6.jpg","img/g/c13-7.jpg","img/g/c13-8.jpg","img/g/c13-9.jpg","img/g/c13-10.jpg","img/g/c13-11.jpg"],["img/g/c14-1.jpg","img/g/c14-2.jpg","img/g/c14-3.jpg","img/g/c14-4.jpg","img/g/c14-5.jpg","img/g/c14-6.jpg","img/g/c14-7.jpg","img/g/c14-8.jpg","img/g/c14-9.jpg","img/g/c14-10.jpg","img/g/c14-11.jpg","img/g/c14-12.jpg","img/g/c14-13.jpg","img/g/c14-14.jpg","img/g/c14-15.jpg","img/g/c14-16.jpg","img/g/c14-17.jpg"],["img/g/c15-1.jpg","img/g/c15-2.jpg","img/g/c15-3.jpg","img/g/c15-4.jpg","img/g/c15-5.jpg","img/g/c15-6.jpg","img/g/c15-7.jpg","img/g/c15-8.jpg","img/g/c15-9.jpg","img/g/c15-10.jpg","img/g/c15-11.jpg","img/g/c15-12.jpg","img/g/c15-13.jpg","img/g/c15-14.jpg","img/g/c15-15.jpg","img/g/c15-16.jpg","img/g/c15-17.jpg"],["img/g/c16-1.jpg","img/g/c16-2.jpg","img/g/c16-3.jpg","img/g/c16-4.jpg","img/g/c16-5.jpg"],["img/g/c17-1.jpg"],["img/g/c18-1.jpg"],["img/g/c19-1.jpg"],["img/g/c20-1.jpg","img/g/c20-2.jpg","img/g/c20-3.jpg","img/g/c20-4.jpg","img/g/c20-5.jpg","img/g/c20-6.jpg","img/g/c20-7.jpg","img/g/c20-8.jpg","img/g/c20-9.jpg","img/g/c20-10.jpg","img/g/c20-11.jpg","img/g/c20-12.jpg","img/g/c20-13.jpg","img/g/c20-14.jpg","img/g/c20-15.jpg","img/g/c20-16.jpg","img/g/c20-17.jpg"],["img/g/c21-1.jpg","img/g/c21-2.jpg","img/g/c21-3.jpg","img/g/c21-4.jpg","img/g/c21-5.jpg","img/g/c21-6.jpg","img/g/c21-7.jpg","img/g/c21-8.jpg","img/g/c21-9.jpg","img/g/c21-10.jpg","img/g/c21-11.jpg","img/g/c21-12.jpg","img/g/c21-13.jpg","img/g/c21-14.jpg","img/g/c21-15.jpg","img/g/c21-16.jpg","img/g/c21-17.jpg"],["img/g/c22-1.jpg"],["img/g/c23-1.jpg","img/g/c23-2.jpg","img/g/c23-3.jpg","img/g/c23-4.jpg","img/g/c23-5.jpg","img/g/c23-6.jpg","img/g/c23-7.jpg","img/g/c23-8.jpg","img/g/c23-9.jpg","img/g/c23-10.jpg","img/g/c23-11.jpg","img/g/c23-12.jpg","img/g/c23-13.jpg","img/g/c23-14.jpg","img/g/c23-15.jpg","img/g/c23-16.jpg","img/g/c23-17.jpg"],["img/g/c24-1.jpg","img/g/c24-2.jpg","img/g/c24-3.jpg","img/g/c24-4.jpg","img/g/c24-5.jpg","img/g/c24-6.jpg","img/g/c24-7.jpg","img/g/c24-8.jpg","img/g/c24-9.jpg","img/g/c24-10.jpg","img/g/c24-11.jpg","img/g/c24-12.jpg","img/g/c24-13.jpg","img/g/c24-14.jpg","img/g/c24-15.jpg","img/g/c24-16.jpg","img/g/c24-17.jpg"],["img/g/c25-1.jpg","img/g/c25-2.jpg","img/g/c25-3.jpg","img/g/c25-4.jpg","img/g/c25-5.jpg","img/g/c25-6.jpg","img/g/c25-7.jpg","img/g/c25-8.jpg","img/g/c25-9.jpg","img/g/c25-10.jpg","img/g/c25-11.jpg","img/g/c25-12.jpg","img/g/c25-13.jpg","img/g/c25-14.jpg","img/g/c25-15.jpg","img/g/c25-16.jpg","img/g/c25-17.jpg"],[],["img/g/c27-1.jpg","img/g/c27-2.jpg","img/g/c27-3.jpg","img/g/c27-4.jpg","img/g/c27-5.jpg","img/g/c27-6.jpg","img/g/c27-7.jpg","img/g/c27-8.jpg","img/g/c27-9.jpg","img/g/c27-10.jpg"],["img/g/c28-1.jpg","img/g/c28-2.jpg","img/g/c28-3.jpg","img/g/c28-4.jpg","img/g/c28-5.jpg","img/g/c28-6.jpg","img/g/c28-7.jpg","img/g/c28-8.jpg","img/g/c28-9.jpg","img/g/c28-10.jpg","img/g/c28-11.jpg","img/g/c28-12.jpg","img/g/c28-13.jpg"],["img/g/c29-1.jpg","img/g/c29-2.jpg","img/g/c29-3.jpg","img/g/c29-4.jpg","img/g/c29-5.jpg","img/g/c29-6.jpg","img/g/c29-7.jpg","img/g/c29-8.jpg","img/g/c29-9.jpg","img/g/c29-10.jpg","img/g/c29-11.jpg","img/g/c29-12.jpg","img/g/c29-13.jpg","img/g/c29-14.jpg","img/g/c29-15.jpg","img/g/c29-16.jpg","img/g/c29-17.jpg"],["img/g/c30-1.jpg","img/g/c30-2.jpg","img/g/c30-3.jpg","img/g/c30-4.jpg","img/g/c30-5.jpg","img/g/c30-6.jpg","img/g/c30-7.jpg","img/g/c30-8.jpg","img/g/c30-9.jpg","img/g/c30-10.jpg","img/g/c30-11.jpg","img/g/c30-12.jpg"],[],["img/g/c32-1.jpg","img/g/c32-2.jpg","img/g/c32-3.jpg","img/g/c32-4.jpg","img/g/c32-5.jpg","img/g/c32-6.jpg","img/g/c32-7.jpg","img/g/c32-8.jpg","img/g/c32-9.jpg","img/g/c32-10.jpg","img/g/c32-11.jpg","img/g/c32-12.jpg","img/g/c32-13.jpg","img/g/c32-14.jpg","img/g/c32-15.jpg","img/g/c32-16.jpg","img/g/c32-17.jpg"],["img/g/c33-1.jpg","img/g/c33-2.jpg","img/g/c33-3.jpg","img/g/c33-4.jpg","img/g/c33-5.jpg","img/g/c33-6.jpg","img/g/c33-7.jpg","img/g/c33-8.jpg","img/g/c33-9.jpg","img/g/c33-10.jpg","img/g/c33-11.jpg","img/g/c33-12.jpg","img/g/c33-13.jpg","img/g/c33-14.jpg","img/g/c33-15.jpg","img/g/c33-16.jpg","img/g/c33-17.jpg"],["img/g/c34-1.jpg"],["img/g/c35-1.jpg","img/g/c35-2.jpg","img/g/c35-3.jpg","img/g/c35-4.jpg","img/g/c35-5.jpg","img/g/c35-6.jpg","img/g/c35-7.jpg","img/g/c35-8.jpg","img/g/c35-9.jpg","img/g/c35-10.jpg","img/g/c35-11.jpg","img/g/c35-12.jpg","img/g/c35-13.jpg","img/g/c35-14.jpg","img/g/c35-15.jpg","img/g/c35-16.jpg","img/g/c35-17.jpg"],["img/g/c36-1.jpg","img/g/c36-2.jpg","img/g/c36-3.jpg","img/g/c36-4.jpg","img/g/c36-5.jpg","img/g/c36-6.jpg","img/g/c36-7.jpg","img/g/c36-8.jpg","img/g/c36-9.jpg","img/g/c36-10.jpg","img/g/c36-11.jpg","img/g/c36-12.jpg","img/g/c36-13.jpg","img/g/c36-14.jpg","img/g/c36-15.jpg","img/g/c36-16.jpg","img/g/c36-17.jpg"],["img/g/c37-1.jpg","img/g/c37-2.jpg","img/g/c37-3.jpg","img/g/c37-4.jpg","img/g/c37-5.jpg","img/g/c37-6.jpg","img/g/c37-7.jpg","img/g/c37-8.jpg","img/g/c37-9.jpg","img/g/c37-10.jpg","img/g/c37-11.jpg","img/g/c37-12.jpg","img/g/c37-13.jpg","img/g/c37-14.jpg","img/g/c37-15.jpg","img/g/c37-16.jpg","img/g/c37-17.jpg"],["img/g/c38-1.jpg","img/g/c38-2.jpg","img/g/c38-3.jpg","img/g/c38-4.jpg","img/g/c38-5.jpg","img/g/c38-6.jpg","img/g/c38-7.jpg","img/g/c38-8.jpg","img/g/c38-9.jpg","img/g/c38-10.jpg","img/g/c38-11.jpg","img/g/c38-12.jpg","img/g/c38-13.jpg","img/g/c38-14.jpg","img/g/c38-15.jpg","img/g/c38-16.jpg","img/g/c38-17.jpg"]];
+function galFor(k){return [cars[k].img].concat(GAL[k]||[])}
+function buildGal(k){let g=document.getElementById('mgal');if(!g){g=document.createElement('div');g.id='mgal';g.className='mgal';g.setAttribute('aria-label','Photos');document.querySelector('.mbox .mi').after(g)}
+const L=galFor(k);g.innerHTML='';g.style.display=L.length>1?'':'none';L.forEach((u,j)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Photo '+(j+1));if(!j)b.className='on';
+const im=new Image();im.loading='lazy';im.alt='';im.src=u;im.onerror=()=>b.remove();b.appendChild(im);b.onclick=()=>{$("mImg").src=u;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))};g.appendChild(b)})}
+</script></body></html>
